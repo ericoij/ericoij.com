@@ -1,0 +1,3670 @@
+0 HEAD
+1 SOUR GRANDMAS-FAMILY-BINDER
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 NOTE Swedish parish research supplements the transcription from provided photographs of family history binder pp. 2-11. Dates and spellings reflect binder; some entries are internally inconsistent.
+0 @I4@ INDI
+1 NAME Olaf /Oij/
+1 BIRT
+2 DATE 14 APR 1909
+2 PLAC Sarpsborg, Norway
+1 DEAT
+2 DATE 13 NOV 1983
+2 PLAC Rockford, Illinois
+1 NOTE Married (1) Christine August 28, 1937; married (2) Gertrude Marie Allsup March 13, 1943, Colorado Springs, Colorado.
+1 FAMC @F3@
+1 FAMS @F36@
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F40@
+0 @I5@ INDI
+1 NAME Gertrude Marie /Allsup/
+1 BIRT
+2 DATE 29 DEC 1912
+2 PLAC St. Louis, Missouri
+1 DEAT
+2 DATE 30 DEC 1990
+2 PLAC Piasa, Macoupin County, Illinois
+1 NOTE Married (1) Jerome C. Hunt; married (2) Olaf Oij, March 13, 1943, Colorado Springs; married (3) Roger Stevens July 12, 1980.
+1 FAMC @F7@
+1 FAMS @F36@
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F41@
+1 FAMS @F42@
+0 @I6@ INDI
+1 NAME William Julius /Hellwig/ III
+1 BIRT
+2 DATE 1925
+1 NOTE Married Norma Jeanne Anderson July 23, 1951, Chicago, Illinois.
+1 FAMC @F14@
+1 FAMS @F37@
+1 SOUR @S1@
+2 PAGE 3
+0 @I7@ INDI
+1 NAME Norma Jeanne /Anderson/
+1 BIRT
+2 DATE 1926
+1 NOTE Married William Julius Hellwig III July 23, 1951, Chicago, Illinois.
+1 FAMC @F35@
+1 FAMS @F37@
+1 SOUR @S1@
+2 PAGE 3
+0 @I8@ INDI
+1 NAME Carl Fredrik /Oij/
+1 BIRT
+2 DATE 3 FEB 1870
+2 PLAC Laxarby, Dalsland, Sweden
+1 DEAT
+2 DATE 2 FEB 1930
+2 PLAC Rockford, Illinois
+1 FAMC @F1@
+1 FAMS @F3@
+1 SOUR @S1@
+2 PAGE 2
+1 SOUR @S2@
+1 SOUR @S3@
+1 SOUR @S14@
+1 NOTE Carl Fredrik appears in the Laxarby household. The binder uses the spelling Oij.
+1 NOTE Nelly’s cemetery index uses Carl Frederick Oij.
+1 SOUR @S31@
+0 @I9@ INDI
+1 NAME Nelly Pauline Petterson /Lovstad/
+1 BIRT
+2 DATE 26 APR 1876
+2 PLAC Sarpsborg, Norway
+1 DEAT
+2 DATE 8 JUL 1950
+2 PLAC Rockford, Illinois
+1 FAMC @F2@
+1 FAMS @F3@
+1 SOUR @S1@
+2 PAGE 2
+1 NOTE The cemetery index uses Nelly Pauline Pettersen Oij. Her dates match the binder. It names Carl Frederick and includes Olaf among the children. Burial at Arlington Memorial Park Cemetery, Rockford, Illinois.
+1 SOUR @S31@
+0 @I10@ INDI
+1 NAME Allen Richard /Allsup/
+1 BIRT
+2 DATE 4 JUN 1886
+2 PLAC St. Louis, Missouri
+1 DEAT
+2 DATE 18 NOV 1958
+2 PLAC St. Louis, Missouri
+1 FAMC @F5@
+1 FAMS @F7@
+1 SOUR @S1@
+2 PAGE 2
+1 NOTE A St. Louis index lists Allen R. Allsup and Fannie H. Arnet on 20 Jun 1910. A 1939 patent names an Allen R. Allsup of that city. Whether he was the same man remains open.
+1 SOUR @S22@
+1 SOUR @S35@
+0 @I11@ INDI
+1 NAME Frances Harwood /Armet/
+1 BIRT
+2 DATE 11 JAN 1885
+2 PLAC St. Louis, Missouri
+1 DEAT
+2 DATE 12 MAR 1976
+2 PLAC Rockford, Illinois
+1 FAMC @F6@
+1 FAMS @F7@
+1 SOUR @S1@
+2 PAGE 2
+1 NOTE Possible spelling in the marriage index is Fannie H. Arnet. Verify book 73, page 460.
+1 SOUR @S22@
+0 @I12@ INDI
+1 NAME William Julius /Hellwig/ II
+1 BIRT
+2 DATE 12 FEB 1890
+2 PLAC Chicago, Illinois
+1 DEAT
+2 DATE 8 MAY 1930
+2 PLAC Oak Park, Illinois
+1 FAMC @F10@
+1 FAMS @F14@
+1 SOUR @S1@
+2 PAGE 2
+0 @I13@ INDI
+1 NAME Loretta Bridget /Johnston/
+1 BIRT
+2 DATE 29 JAN 1890
+1 DEAT
+2 DATE 13 SEP 1946
+2 PLAC Berwyn, Illinois
+1 FAMC @F13@
+1 FAMS @F14@
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F44@
+1 NOTE Laura Bridget is a possible alternate reading of Loretta Bridget in a family profile.
+1 SOUR @S34@
+0 @I14@ INDI
+1 NAME Richard Wallace /Anderson/
+1 BIRT
+2 DATE 7 FEB 1900
+2 PLAC Berwyn, Illinois
+1 DEAT
+2 DATE 16 AUG 1974
+2 PLAC LaGrange, Illinois
+1 FAMC @F19@
+1 FAMS @F35@
+1 SOUR @S1@
+2 PAGE 3
+0 @I15@ INDI
+1 NAME Florence Eleanor /Kelly/
+1 BIRT
+2 DATE 24 OCT 1897
+2 PLAC Chicago, Illinois
+1 DEAT
+2 DATE 28 SEP 1982
+2 PLAC LaGrange, Illinois
+1 FAMC @F34@
+1 FAMS @F35@
+1 SOUR @S1@
+2 PAGE 3
+0 @I16@ INDI
+1 NAME Daniel /Öij/
+1 NAME Daniel /Oij/
+1 BIRT
+2 DATE 16 FEB 1825
+2 PLAC Tveta, Värmland, Sweden
+1 OCCU Soldier
+1 EVEN
+2 TYPE Enlistment
+2 DATE OCT 1849
+2 NOTE Tössbo Company, Västgöta-Dals Regiment
+2 SOUR @S10@
+1 OCCU Vice corporal
+2 DATE 1866
+2 SOUR @S13@
+2 STAT challenged
+2 NOTE Probable parents based on exact birth date and parish. Identity link needs confirmation.
+1 FAMS @F1@
+1 NOTE The binder calls him Daniel Oij and gives Dalsland. Laxarby records show soldier Daniel Öij, born 16 February 1825 in Tveta, Värmland.
+1 NOTE A Daniel born that day in Billsvik, Tveta, appears with Sven Petter Boman and Cajsa Andersdotter. The matching date and parish make them his probable parents.
+1 NOTE No record found yet traces Daniel continuously from the Boman household into military service.
+1 NOTE Swedish soldiers could take a service name alongside a patronymic. Some took a predecessor’s name. Practices varied by regiment.
+1 NOTE Daniel enlisted in October 1849 in the Tössbo Company of the Västgöta-Dals Regiment. His earlier name appears to read Daniel Svensson.
+1 NOTE The 1852 roll lists Olof Olsson Öij leaving post 700 at Öjersbyn in Mo parish and Daniel Öij succeeding him. This is a service connection. No kinship is established.
+1 NOTE The 1856 and 1859 rolls still list Daniel at no. 700. By 1866 he was a vice corporal at no. 675 in Laxarby and still used Öij.
+1 NOTE The place name Öjersbyn may explain the name Öij. The rolls show how Daniel acquired it but do not explain who coined it or why.
+1 SOUR @S9@
+1 SOUR @S10@
+1 SOUR @S11@
+1 SOUR @S12@
+1 SOUR @S13@
+1 NOTE The later family spelling is Oij. The records here do not establish when the spelling changed.
+1 SOUR @S1@
+2 PAGE 3
+1 SOUR @S2@
+1 SOUR @S3@
+1 SOUR @S4@
+1 SOUR @S5@
+1 SOUR @S6@
+1 SOUR @S7@
+1 SOUR @S8@
+1 SOUR @S14@
+1 NOTE Possible parents — Sven Petter Boman and Cajsa Andersdotter. Probable link to Daniel. The boy’s birthday and parish match the soldier’s. His move into service remains untraced.
+0 @I17@ INDI
+1 NAME Britta /Andersdotter/
+1 NAME Bergetta
+1 BIRT
+2 DATE 10 APR 1838
+2 PLAC Solvik, Laxarby, Sweden
+1 DEAT
+2 DATE 28 JAN 1875
+2 PLAC Närsidan, Laxarby, Sweden
+1 BURI
+2 DATE 7 FEB 1875
+1 FAMS @F1@
+1 NOTE The binder calls her Bergetta. The parish records name Britta Andersdotter. She was buried on 7 Feb 1875. Her recorded age of 36 years, 9 months and 18 days agrees with her birthday.
+1 SOUR @S1@
+2 PAGE 3
+1 SOUR @S2@
+1 SOUR @S3@
+1 SOUR @S4@
+1 SOUR @S14@
+1 SOUR @S15@
+1 SOUR @S16@
+1 SOUR @S17@
+1 NOTE Possible parents — Anders Amundsson and Andersdotter (given name uncertain). Likely family of Britta. Her birth date and village match. The readings of her parents’ names need confirmation.
+0 @I18@ INDI
+1 NAME Martin Petterson /Lovstad/
+1 BIRT
+2 DATE ABT 1847
+2 PLAC Norway
+1 DEAT
+2 DATE 30 JUL 1912
+2 PLAC Norway
+1 FAMS @F2@
+1 SOUR @S1@
+2 PAGE 3
+0 @I19@ INDI
+1 NAME Mathilde
+1 BIRT
+2 DATE ABT 1848
+2 PLAC Norway
+1 DEAT
+2 DATE 19 JUL 1937
+2 PLAC Norway
+1 FAMS @F2@
+1 SOUR @S1@
+2 PAGE 3
+0 @I20@ INDI
+1 NAME Allen Sheperd /Allsup/
+1 BIRT
+2 DATE 20 JUN 1856
+2 PLAC Medora, Indiana
+1 DEAT
+2 DATE 15 APR 1948
+2 PLAC St. Louis, Missouri
+1 NOTE Married (1) Lydia Ameling June 13, 1885; married (2) Laura Crump about 1886.
+1 FAMC @F4@
+1 FAMS @F5@
+1 SOUR @S1@
+2 PAGE 4
+1 NOTE The binder lists these children together. Check Anna and Ruth’s mother against original records.
+1 FAMS @F43@
+1 NOTE Indexed as Allen Shepherd Alsup with Lydia Amling on 12 Jun 1885. Binder gives 13 Jun. The difference may reflect two steps in the marriage process.
+1 SOUR @S22@
+0 @I21@ INDI
+1 NAME Lydia /Ameling/
+1 BIRT
+2 DATE ABT 1860
+2 PLAC Missouri
+1 DEAT
+2 DATE 9 NOV 1898
+2 PLAC St. Louis, Missouri
+1 FAMS @F5@
+1 SOUR @S1@
+2 PAGE 4
+1 NOTE Also indexed as Lydia Amling. The index date differs by one day from the binder.
+1 SOUR @S22@
+0 @I22@ INDI
+1 NAME John Taylor /Armet/
+1 BIRT
+2 DATE 1858
+2 PLAC Edinburgh, Scotland
+1 FAMS @F6@
+1 SOUR @S1@
+2 PAGE 4
+0 @I23@ INDI
+1 NAME Abigal /Smith/
+1 BIRT
+2 DATE 4 AUG 1864
+2 PLAC Greenville, Illinois
+1 DEAT
+2 DATE 14 MAR 1948
+2 PLAC Colorado Springs, Colorado
+1 NOTE Given name spelled “Abigal” in the binder.
+1 FAMS @F6@
+1 SOUR @S1@
+2 PAGE 4
+1 NOTE Likely match in Colorado Springs. Evergreen Cemetery lists Abbie Harwood Armet, buried 16 Mar 1948, two days after the reported death. Retain Smith pending a record of her parents.
+1 SOUR @S32@
+0 @I24@ INDI
+1 NAME William Julius /Hellwig/ I
+1 BIRT
+2 DATE 3 JUN 1855
+2 PLAC Germany
+1 DEAT
+2 DATE 13 JAN 1917
+2 PLAC Chicago, Illinois
+1 FAMC @F8@
+1 FAMS @F10@
+1 SOUR @S1@
+2 PAGE 4
+0 @I25@ INDI
+1 NAME Mary /Preis/
+1 BIRT
+2 DATE 21 SEP 1860
+2 PLAC Chicago, Illinois
+1 DEAT
+2 DATE 20 JAN 1931
+2 PLAC Chicago, Illinois
+1 FAMC @F9@
+1 FAMS @F10@
+1 SOUR @S1@
+2 PAGE 4
+1 FAMS @F45@
+1 NOTE Illinois marriage compilation agrees on the spouses and 1879, but estimates Mary’s birth in 1858. Binder gives 1860.
+1 SOUR @S33@
+0 @I26@ INDI
+1 NAME Thomas F. /Johnston/ II
+1 BIRT
+2 DATE 4 JUL 1849
+2 PLAC Athlone, Ireland
+1 DEAT
+2 DATE 29 JAN 1925
+2 PLAC Chicago, Illinois
+1 FAMC @F11@
+1 FAMS @F13@
+1 SOUR @S1@
+2 PAGE 4
+0 @I27@ INDI
+1 NAME Ellen /Walsh/
+1 BIRT
+2 DATE 27 MAR 1856
+2 PLAC Chicago, Illinois
+1 DEAT
+2 DATE 6 DEC 1926
+2 PLAC Berwyn, Illinois
+1 NOTE Married Thomas F. Johnston II January 2, 1872 in Holy Family Parish.
+1 FAMC @F12@
+1 FAMS @F13@
+1 SOUR @S1@
+2 PAGE 5
+1 NOTE The profile agrees on Patrick, Thomas and the wedding date. It lists burial in Evanston and differs on the children. Check the Cook County returns under Welsh and Walsh.
+1 SOUR @S34@
+0 @I28@ INDI
+1 NAME Per Johan /Anderson/
+1 BIRT
+2 DATE 27 APR 1856
+2 PLAC Sweden
+1 DEAT
+2 DATE 12 APR 1934
+2 PLAC Berwyn, Illinois
+1 NOTE The binder also names him as son of Anders Petter Person, but lists his surname as Anderson.
+1 FAMC @F15@
+1 FAMS @F19@
+1 SOUR @S1@
+2 PAGE 5
+0 @I29@ INDI
+1 NAME Carolina /Karlberg/
+1 BIRT
+2 DATE 3 JUL 1859
+2 PLAC Karlskoga, Värmland, Sweden
+1 DEAT
+2 DATE 31 DEC 1913
+2 PLAC Berwyn, Illinois
+1 FAMC @F18@
+1 FAMS @F19@
+1 SOUR @S1@
+2 PAGE 5
+0 @I30@ INDI
+1 NAME William Cosker /Kelly/
+1 BIRT
+2 DATE 29 MAR 1858
+2 PLAC Pembroke, Wales
+1 DEAT
+2 DATE 31 JAN 1925
+2 PLAC Chicago, Illinois
+1 FAMC @F22@
+1 FAMS @F34@
+1 SOUR @S1@
+2 PAGE 5
+0 @I31@ INDI
+1 NAME Alice Susan /Roach/
+1 BIRT
+2 DATE 10 JAN 1868
+2 PLAC Shediac, New Brunswick
+1 DEAT
+2 DATE 26 NOV 1934
+2 PLAC Chicago, Illinois
+1 FAMC @F33@
+1 FAMS @F34@
+1 SOUR @S1@
+2 PAGE 6
+0 @I40@ INDI
+1 NAME Richard /Allsup/
+1 BIRT
+2 DATE ABT 1825
+2 PLAC Indiana
+1 DEAT
+2 DATE 18 APR 1898
+2 PLAC Brownstown, Indiana
+1 FAMS @F4@
+1 SOUR @S1@
+2 PAGE 6
+1 NOTE Likely Richard Heighton Allsup. A census transcription gives age 26 in 1850. FamilySearch estimates 1825. His father’s reported September 1824 death warrants checking the birth date.
+1 SOUR @S22@
+1 SOUR @S23@
+1 SOUR @S25@
+1 SOUR @S36@
+1 NOTE Likely marriage 8 Nov 1854 in Jackson County, Indiana.
+1 NOTE Proposed parents — John Allsup Jr. and Nancy Shoemaker. See family research notes.
+0 @I41@ INDI
+1 NAME Louisa /Shepard/
+1 BIRT
+2 DATE ABT 1835
+2 PLAC Indiana
+1 FAMS @F4@
+1 SOUR @S1@
+2 PAGE 6
+1 NOTE Also indexed as Louisa A. Shepherd and Louisa Abigail Shepherd.
+1 SOUR @S22@
+1 SOUR @S23@
+1 NOTE Likely marriage 8 Nov 1854 in Jackson County, Indiana.
+0 @I48@ INDI
+1 NAME August J. /Hellwig/
+1 BIRT
+2 NOTE Germany
+1 FAMS @F8@
+1 SOUR @S1@
+2 PAGE 6
+0 @I49@ INDI
+1 NAME Johanna /Warnecke/
+1 BIRT
+2 NOTE Germany
+1 FAMS @F8@
+1 SOUR @S1@
+2 PAGE 6
+0 @I50@ INDI
+1 NAME John P. /Preis/
+1 BIRT
+2 DATE 28 MAY 1833
+2 PLAC Hanover, Germany
+1 DEAT
+2 DATE 28 JAN 1896
+2 PLAC Chicago, Illinois
+1 FAMS @F9@
+1 SOUR @S1@
+2 PAGE 6
+0 @I51@ INDI
+1 NAME Wilhelmine /Meier/
+1 BIRT
+2 DATE 19 DEC 1832
+2 PLAC Altmark, Prussia
+1 DEAT
+2 DATE 27 APR 1905
+2 PLAC Chicago, Illinois
+1 FAMS @F9@
+1 SOUR @S1@
+2 PAGE 6
+0 @I52@ INDI
+1 NAME Thomas F. /Johnston/ I
+1 BIRT
+2 NOTE Ireland
+1 FAMS @F11@
+1 SOUR @S1@
+2 PAGE 7
+0 @I53@ INDI
+1 NAME Mary /Finley/
+1 BIRT
+2 NOTE Ireland
+1 FAMS @F11@
+1 SOUR @S1@
+2 PAGE 7
+0 @I54@ INDI
+1 NAME Patrick /Walsh/
+1 BIRT
+2 NOTE Ireland
+1 FAMS @F12@
+1 SOUR @S1@
+2 PAGE 7
+0 @I56@ INDI
+1 NAME Anders Petter /Person/
+1 BIRT
+2 DATE 1820
+2 PLAC Sweden
+1 FAMS @F15@
+1 SOUR @S1@
+2 PAGE 7
+0 @I57@ INDI
+1 NAME Anna Sophia /Nilson/
+1 BIRT
+2 DATE 1831
+2 PLAC Sweden
+1 FAMS @F15@
+1 SOUR @S1@
+2 PAGE 7
+0 @I58@ INDI
+1 NAME Johann /Karlberg/
+1 BIRT
+2 DATE 22 APR 1830
+2 PLAC Södermanland, Sweden
+1 DEAT
+2 DATE 2 JUN 1873
+2 PLAC Sweden
+1 NOTE Listed as the son of Johann DeLajacobi.
+1 FAMC @F16@
+1 FAMS @F18@
+1 SOUR @S1@
+2 PAGE 7
+0 @I59@ INDI
+1 NAME Anna Maria /Anderson/
+1 BIRT
+2 DATE 16 JAN 1822
+2 PLAC Karlskoga, Sweden
+1 DEAT
+2 DATE 29 AUG 1879
+2 PLAC Sweden
+1 FAMC @F17@
+1 FAMS @F18@
+1 SOUR @S1@
+2 PAGE 7
+0 @I60@ INDI
+1 NAME William /Kelly/
+1 BIRT
+2 DATE ABT 1826
+2 PLAC Frampton, Gloucestershire, England
+1 DEAT
+2 DATE 11 MAY 1883
+2 PLAC Pittsburgh, Pennsylvania
+1 FAMC @F20@
+1 FAMS @F22@
+1 SOUR @S1@
+2 PAGE 7
+0 @I61@ INDI
+1 NAME Susanna /Cosker/
+1 BIRT
+2 DATE ABT 1831
+2 PLAC Dale, Pembrokeshire, Wales
+1 DEAT
+2 DATE 29 MAY 1888
+2 PLAC Pittsburgh, Pennsylvania
+1 FAMC @F21@
+1 FAMS @F22@
+1 SOUR @S1@
+2 PAGE 7
+0 @I62@ INDI
+1 NAME Edward James /Roach/
+1 BIRT
+2 DATE 1842
+2 PLAC Cornwallis, Nova Scotia
+1 DEAT
+2 DATE 30 JUN 1910
+2 PLAC Jamaica Plain, Massachusetts
+1 FAMC @F32@
+1 FAMS @F33@
+1 SOUR @S1@
+2 PAGE 8
+0 @I63@ INDI
+1 NAME Eleanor Ann /Geldart/
+1 BIRT
+2 DATE 13 MAR 1840
+2 PLAC Hillsborough, New Brunswick
+1 DEAT
+2 DATE 10 OCT 1930
+2 PLAC Boston, Massachusetts
+1 FAMC @F31@
+1 FAMS @F33@
+1 SOUR @S1@
+2 PAGE 8
+1 FAMS @F46@
+1 NOTE The compilation gives about 1843 in Salisbury for an Eleanor in this family. The binder gives 1840 in Hillsborough. Identity needs checking.
+1 SOUR @S29@
+0 @I116@ INDI
+1 NAME Johann /DeLajacobi/
+1 FAMS @F16@
+1 SOUR @S1@
+2 PAGE 8
+0 @I118@ INDI
+1 NAME Anders /Anderson/
+1 BIRT
+2 DATE ABT 1795
+2 PLAC Karlskoga, Sweden
+1 DEAT
+2 NOTE Sweden
+1 FAMS @F17@
+1 SOUR @S1@
+2 PAGE 8
+0 @I119@ INDI
+1 NAME Anna /Pearson/
+1 BIRT
+2 DATE 1796
+2 PLAC Sweden
+1 DEAT
+2 DATE 1878
+2 PLAC Sweden
+1 FAMS @F17@
+1 SOUR @S1@
+2 PAGE 8
+0 @I120@ INDI
+1 NAME Thomas /Kelly/
+1 FAMS @F20@
+1 SOUR @S1@
+2 PAGE 8
+0 @I122@ INDI
+1 NAME Richard /Cosker/
+1 BIRT
+2 DATE ABT 1773
+2 PLAC Marloes, Pembrokeshire, Wales
+1 FAMS @F21@
+1 SOUR @S1@
+2 PAGE 8
+0 @I123@ INDI
+1 NAME Martha (surname unrecorded)
+1 BIRT
+2 DATE ABT 1785
+2 PLAC Walwyn’s Castle, Pembrokeshire, Wales
+1 FAMS @F21@
+1 SOUR @S1@
+2 PAGE 8
+0 @I124@ INDI
+1 NAME Thomas /Roach/
+1 BIRT
+2 NOTE Ireland
+1 FAMS @F32@
+1 SOUR @S1@
+2 PAGE 9
+0 @I125@ INDI
+1 NAME Jane /Shaw/
+1 BIRT
+2 NOTE Scotland
+1 FAMS @F32@
+1 SOUR @S1@
+2 PAGE 9
+0 @I126@ INDI
+1 NAME Lewis /Geldart/
+1 BIRT
+2 DATE ABT 1811
+2 PLAC Elgin, New Brunswick
+1 NOTE Married Hannah Lewis May 14, 1831, Salisbury Parish, New Brunswick.
+1 FAMC @F29@
+1 FAMS @F31@
+1 SOUR @S1@
+2 PAGE 9
+0 @I127@ INDI
+1 NAME Hannah /Lewis/
+1 BIRT
+2 DATE ABT 1812
+2 PLAC New Brunswick
+1 FAMC @F30@
+1 FAMS @F31@
+1 SOUR @S1@
+2 PAGE 9
+0 @I252@ INDI
+1 NAME John /Geldart/ III
+1 BIRT
+2 DATE ABT 1778
+2 PLAC Hillsborough, Nova Scotia
+1 DEAT
+2 DATE 28 MAY 1854
+2 PLAC Elgin, New Brunswick
+1 FAMC @F25@
+1 FAMS @F29@
+1 SOUR @S1@
+2 PAGE 9
+0 @I253@ INDI
+1 NAME Elizabeth Mary /Lutz/
+1 BIRT
+2 DATE ABT 1783
+2 PLAC Coverdale, New Brunswick
+1 DEAT
+2 DATE ABT 1851
+2 PLAC Elgin, New Brunswick
+1 FAMC @F28@
+1 FAMS @F29@
+1 SOUR @S1@
+2 PAGE 9
+1 NOTE Two family compilations place Elizabeth in Peter Lutz and Mary Ricker’s family. The reported 1827 wedding is 44 years after her birth.
+1 SOUR @S19@
+1 SOUR @S21@
+0 @I254@ INDI
+1 NAME Felix /Lewis/
+1 BIRT
+2 DATE 1773
+2 PLAC New York State
+1 FAMS @F30@
+1 SOUR @S1@
+2 PAGE 9
+0 @I255@ INDI
+1 NAME Elizabeth /Trites/
+1 BIRT
+2 DATE 1780
+1 FAMS @F30@
+1 SOUR @S1@
+2 PAGE 9
+1 NOTE A compilation places the wife of Felix Lewis around 1779 and gives 12 Oct 1855 as her death. Her proposed parents need independent evidence.
+1 SOUR @S27@
+1 SOUR @S28@
+1 NOTE Proposed parents — Johann Jacob Trites and Rosanna Ricker. See family research notes.
+0 @I504@ INDI
+1 NAME John /Geldart/ II
+1 BIRT
+2 DATE ABT 1755
+2 PLAC Carleton, Yorkshire, England
+1 DEAT
+2 DATE 1839
+2 PLAC Pollet River, New Brunswick
+1 FAMC @F23@
+1 FAMS @F25@
+1 SOUR @S1@
+2 PAGE 10
+1 NOTE A family history places John, 19, and his uncle Joshua, 48, on the Albion from Hull in 1774. It names Mattie Smith and a son John who married a Lutz. Joshua is a collateral relative.
+1 SOUR @S30@
+0 @I505@ INDI
+1 NAME Martha “Mattie” /Smith/
+1 BIRT
+2 DATE ABT 1763
+2 PLAC New Brunswick
+1 DEAT
+2 DATE ABT 1848
+1 FAMC @F24@
+1 FAMS @F25@
+1 SOUR @S1@
+2 PAGE 10
+1 NOTE The compilation gives Philadelphia as her birthplace. The binder gives New Brunswick. Neither location has been confirmed.
+1 SOUR @S39@
+0 @I506@ INDI
+1 NAME Peter /Lutz/
+1 BIRT
+2 DATE 12 MAR 1750/51
+2 PLAC Kreuzwertheim, Bavaria, Germany
+1 NOTE Binder lists his parents as Michael Lutz and Katherine Schaaf; dates appear internally inconsistent as recorded. Married Mary Ricker in 1827, New Brunswick.
+1 FAMS @F28@
+1 SOUR @S1@
+2 PAGE 10
+1 NOTE Possible parents — Michael Lutz and Katherine Schaaf. Disputed parentage. Peter’s listed birth precedes the births of both proposed parents.
+1 NOTE The museum identifies a Peter born 12 Mar 1751 to Michael Lutz and Anna Walburgis Weissler. The compiled line links him to Mary Ricker. Verify the marriage and the identity of the emigrant in original records.
+1 SOUR @S18@
+1 SOUR @S19@
+1 SOUR @S20@
+1 SOUR @S21@
+1 NOTE Proposed parents — Georg Michael Lutz and Anna Walburgis Weissler.
+0 @I507@ INDI
+1 NAME Mary /Ricker/
+1 BIRT
+2 DATE 1756
+2 PLAC Germany
+1 DEAT
+2 DATE 1851
+2 PLAC New Brunswick
+1 FAMS @F28@
+1 SOUR @S1@
+2 PAGE 10
+1 NOTE The reported 1827 wedding remains unverified. The compilation gives her mother as Rachel Somers, a name awaiting confirmation.
+1 SOUR @S19@
+1 SOUR @S21@
+1 NOTE The name Rachel Somers is disputed. Jacob’s later marriage to a widow does not identify Mary’s mother.
+1 SOUR @S18@
+1 SOUR @S40@
+1 NOTE Father listed as Jacob Ricker in the binder. Mother unresolved.
+0 @I1008@ INDI
+1 NAME John /Geldart/ I
+1 BIRT
+2 DATE ABT 1729
+2 PLAC Carleton, Yorkshire, England
+1 FAMS @F23@
+1 SOUR @S1@
+2 PAGE 10
+1 NOTE A compilation names Mary Rundar and their son John, born around 1755. No link to earlier Yorkshire families established.
+1 SOUR @S38@
+0 @I1009@ INDI
+1 NAME Mary /Rundar/
+1 BIRT
+2 DATE ABT 1733
+2 PLAC Carleton, Yorkshire, England
+1 FAMS @F23@
+1 SOUR @S1@
+2 PAGE 10
+0 @I1010@ INDI
+1 NAME James /Smith/ Sr.
+1 BIRT
+2 DATE 1737
+2 PLAC Hillsborough, Nova Scotia
+1 FAMS @F24@
+1 SOUR @S1@
+2 PAGE 11
+1 NOTE The compilation names James as Martha’s father. The year 1737 comes from the binder.
+1 SOUR @S39@
+0 @I1012@ INDI
+1 NAME Michael /Lutz/
+1 BIRT
+2 DATE 1766
+2 PLAC Wertheim, Germany
+1 DEAT
+2 DATE 1870
+2 PLAC Wilson, New Brunswick
+1 NOTE Dates copied as written in the binder; listed son Peter Lutz has an earlier birth date.
+1 FAMS @F26@
+1 SOUR @S1@
+2 PAGE 11
+1 NOTE Retained as a disputed binder record. The museum gives 1766 as the year of settlement for a Michael born in 1723. These entries may describe one person.
+1 SOUR @S18@
+1 SOUR @S19@
+0 @I1013@ INDI
+1 NAME Katherine /Schaaf/
+1 BIRT
+2 DATE 1770
+2 PLAC Wertheim, Germany
+1 DEAT
+2 NOTE Wilson, New Brunswick
+1 FAMS @F26@
+1 SOUR @S1@
+2 PAGE 11
+1 NOTE The compiled genealogy calls Katherine a later spouse. Her position as Peter’s mother is disputed.
+1 SOUR @S19@
+0 @I1014@ INDI
+1 NAME Jacob /Ricker/
+1 BIRT
+2 DATE 1730
+2 PLAC Germany
+1 DEAT
+2 DATE 1780
+1 FAMS @F27@
+1 SOUR @S1@
+2 PAGE 11
+1 NOTE A historical account places Jacob with a family before his marriage to the Somers widow. The identity of Mary’s mother remains open.
+1 SOUR @S18@
+1 SOUR @S40@
+0 @I1015@ INDI
+1 NAME (given name unrecorded) /Somers/
+1 BIRT
+2 DATE 1734
+1 FAMS @F27@
+1 SOUR @S1@
+2 PAGE 11
+1 NOTE Rachel is a possible given name from record 19. The binder supplies only Somers.
+1 SOUR @S19@
+1 NOTE The museum identifies the widow as Christiana. Wright describes Rachel Somers as her daughter. Neither can be assigned as Mary’s birth mother here.
+1 SOUR @S18@
+1 SOUR @S40@
+0 @ICoij1@ INDI
+1 NAME Birger Daniel /Oij/
+1 BIRT
+2 DATE 25 DEC 1894
+2 PLAC Norway
+1 DEAT
+2 DATE 29 SEP 1895
+2 PLAC Norway
+1 FAMC @F3@
+1 SOUR @S1@
+2 PAGE 2
+0 @ICoij2@ INDI
+1 NAME Esther Marie /Oij/
+1 BIRT
+2 DATE 30 DEC 1895
+2 PLAC Norway
+1 DEAT
+2 DATE 23 AUG 1953
+2 PLAC Los Angeles, California
+1 NOTE Married Arvid Emanuel Adolphson around 1920.
+1 FAMC @F3@
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F47@
+0 @ICoij3@ INDI
+1 NAME Rachel /Oij/
+1 BIRT
+2 DATE 18 JAN 1898
+2 PLAC Norway
+1 DEAT
+2 DATE 23 NOV 1953
+2 PLAC Rockford, Illinois
+1 NOTE Married Clarence Mellenberndt around 1929.
+1 FAMC @F3@
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F48@
+0 @ICoij4@ INDI
+1 NAME Birger Daniel /Oij/
+1 BIRT
+2 DATE 7 OCT 1899
+2 PLAC Norway
+1 DEAT
+2 DATE 7 DEC 1899
+2 PLAC Norway
+1 FAMC @F3@
+1 SOUR @S1@
+2 PAGE 2
+0 @ICoij5@ INDI
+1 NAME Walborg /Oij/
+1 BIRT
+2 DATE 17 DEC 1900
+2 PLAC Sarpsborg, Norway
+1 DEAT
+2 DATE 21 MAY 1983
+2 PLAC Rockford, Illinois
+1 NOTE Married Henry G. Anderson October 31, 1925.
+1 FAMC @F3@
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F49@
+0 @ICoij6@ INDI
+1 NAME Sigrid Louise /Oij/
+1 BIRT
+2 DATE 19 JAN 1903
+2 PLAC Norway
+1 DEAT
+2 DATE 7 JUN 1993
+2 PLAC Rockford, Illinois
+1 NOTE Married Richard C. Anderson.
+1 FAMC @F3@
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F50@
+0 @ICoij7@ INDI
+1 NAME Henry /Oij/
+1 BIRT
+2 DATE 18 MAR 1905
+2 PLAC Norway
+1 DEAT
+2 DATE 10 NOV 1975
+2 PLAC Rockford, Illinois
+1 NOTE Married Nettie Martin.
+1 FAMC @F3@
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F51@
+0 @ICoij8@ INDI
+1 NAME Roald /Oij/
+1 BIRT
+2 DATE 25 AUG 1910
+2 PLAC Norway
+1 DEAT
+2 DATE 10 OCT 1990
+1 NOTE Married Velma L. Beverlin.
+1 FAMC @F3@
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F52@
+0 @ICoij9@ INDI
+1 NAME Ruth Niney /Oij/
+1 BIRT
+2 DATE 19 JUN 1917
+2 PLAC Rockford, Illinois
+1 DEAT
+2 DATE 1992
+1 NOTE Married Roy W. Swenson.
+1 FAMC @F3@
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F53@
+0 @ICalls1@ INDI
+1 NAME Frances Marion /Allsup/
+1 BIRT
+2 DATE 25 JUL 1910
+1 DEAT
+2 DATE 1 APR 1963
+1 NOTE Married Charles Whitaker; later Maurice Clawson.
+1 FAMC @F7@
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F54@
+1 FAMS @F55@
+0 @ICalls2@ INDI
+1 NAME Clara Roberta /Allsup/
+1 BIRT
+2 DATE 1917
+1 NOTE Married Ryan Henderson.
+1 FAMC @F7@
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F56@
+0 @ICalls3@ INDI
+1 NAME Anna V. /Allsup/
+1 BIRT
+2 DATE 15 JAN 1890
+2 PLAC St. Louis, Missouri
+1 DEAT
+2 DATE 9 DEC 1955
+2 PLAC St. Louis, Missouri
+1 FAMC @F5@
+1 SOUR @S1@
+2 PAGE 4
+0 @ICalls4@ INDI
+1 NAME Ruth E. /Allsup/
+1 BIRT
+2 DATE ABT 1896
+1 FAMC @F5@
+1 SOUR @S1@
+2 PAGE 4
+0 @ICarm1@ INDI
+1 NAME Leon Telford /Armet/
+1 BIRT
+2 DATE 26 APR 1886
+2 PLAC Missouri
+1 DEAT
+2 DATE 1970
+2 PLAC Colorado Springs, Colorado
+1 NOTE Married Anna Marie Buddenhagen.
+1 FAMC @F6@
+1 SOUR @S1@
+2 PAGE 4
+1 FAMS @F57@
+0 @ICarm2@ INDI
+1 NAME Leslie Robertson /Armet/
+1 BIRT
+2 DATE 4 MAY 1891
+2 PLAC Missouri
+1 DEAT
+2 DATE 4 OCT 1968
+2 PLAC Los Angeles, California
+1 NOTE Married Mildred E. Logue.
+1 FAMC @F6@
+1 SOUR @S1@
+2 PAGE 4
+1 FAMS @F58@
+0 @ICarm3@ INDI
+1 NAME Homer Parker /Armet/
+1 BIRT
+2 DATE 2 NOV 1893
+2 PLAC Missouri
+1 DEAT
+2 DATE 11 JUL 1962
+2 PLAC Orange County, California
+1 NOTE Married Gertrude Barbara Moeller.
+1 FAMC @F6@
+1 SOUR @S1@
+2 PAGE 4
+1 FAMS @F59@
+0 @ICarm4@ INDI
+1 NAME Ethel M. /Armet/
+1 BIRT
+2 DATE 1895
+2 PLAC Missouri
+1 FAMC @F6@
+1 SOUR @S1@
+2 PAGE 4
+0 @IChell1@ INDI
+1 NAME Wilhelmina /Hellwig/
+1 BIRT
+2 DATE 22 JUN 1884
+1 DEAT
+2 DATE 22 SEP 1884
+2 PLAC Chicago, Illinois
+1 FAMC @F10@
+1 SOUR @S1@
+2 PAGE 4
+0 @IChell2@ INDI
+1 NAME Walter A. /Hellwig/
+1 BIRT
+2 DATE 19 JUN 1886
+2 PLAC Chicago, Illinois
+1 DEAT
+2 DATE 27 MAR 1962
+2 PLAC Los Angeles, California
+1 NOTE Married Catherine "Kate" Baller.
+1 FAMC @F10@
+1 SOUR @S1@
+2 PAGE 4
+1 FAMS @F60@
+0 @IChell3@ INDI
+1 NAME Emma /Hellwig/
+1 BIRT
+2 DATE 16 MAY 1895
+1 DEAT
+2 DATE 22 JAN 1902
+2 PLAC Chicago, Illinois
+1 FAMC @F10@
+1 SOUR @S1@
+2 PAGE 4
+0 @IChell4@ INDI
+1 NAME Walter J. /Hellwig/
+1 BIRT
+2 DATE 9 FEB 1910
+2 PLAC Chicago, Illinois
+1 DEAT
+2 DATE 7 MAR 1982
+2 PLAC Chicago, Illinois
+1 NOTE Married Stella Koziel April 9, 1930.
+1 FAMC @F14@
+1 SOUR @S1@
+2 PAGE 3
+1 FAMS @F61@
+0 @IChell5@ INDI
+1 NAME Loretta Roberta /Hellwig/
+1 BIRT
+2 DATE 11 AUG 1911
+1 DEAT
+2 DATE 5 NOV 1977
+2 PLAC Berwyn, Illinois
+1 NOTE Married Carl Edwin Taeschner October 7, 1933.
+1 FAMC @F14@
+1 SOUR @S1@
+2 PAGE 3
+1 FAMS @F62@
+0 @IChell6@ INDI
+1 NAME Bernice Dorothea /Hellwig/
+1 BIRT
+2 DATE 24 MAR 1913
+1 DEAT
+2 DATE 30 AUG 1988
+2 PLAC Berwyn, Illinois
+1 FAMC @F14@
+1 SOUR @S1@
+2 PAGE 3
+0 @IChell7@ INDI
+1 NAME Lucille /Hellwig/
+1 BIRT
+2 DATE 24 JUL 1915
+1 DEAT
+2 DATE 30 JAN 1983
+2 PLAC Superior, Michigan
+1 NOTE Married Irwin W. Stech December 1933.
+1 FAMC @F14@
+1 SOUR @S1@
+2 PAGE 3
+1 FAMS @F63@
+0 @IChell8@ INDI
+1 NAME Robert Thomas /Hellwig/
+1 BIRT
+2 DATE 26 NOV 1917
+2 PLAC Chicago, Illinois
+1 DEAT
+2 DATE 25 JUL 1984
+2 PLAC North Fort Myers, Florida
+1 NOTE Married (1) Marie Claire Dybas; (2) Barbara Gale Perry.
+1 FAMC @F14@
+1 SOUR @S1@
+2 PAGE 3
+1 FAMS @F64@
+1 FAMS @F65@
+0 @IChell9@ INDI
+1 NAME Irene Jeanneann /Hellwig/
+1 BIRT
+2 DATE 30 MAR 1923
+2 PLAC Chicago, Illinois
+1 DEAT
+2 DATE 24 JAN 1977
+2 PLAC Berwyn, Illinois
+1 NOTE Married Charles Robert Kniskern May 5, 1942.
+1 FAMC @F14@
+1 SOUR @S1@
+2 PAGE 3
+1 FAMS @F66@
+0 @IChell10@ INDI
+1 NAME John Patrick /Hellwig/
+1 BIRT
+2 DATE 16 JUL 1927
+2 PLAC Chicago, Illinois
+1 DEAT
+2 DATE 4 APR 2001
+2 PLAC Berwyn, Illinois
+1 NOTE Married Vlasta Bisek August 25, 1948.
+1 FAMC @F14@
+1 SOUR @S1@
+2 PAGE 3
+1 FAMS @F67@
+0 @ICpreis1@ INDI
+1 NAME William /Preis/
+1 FAMC @F9@
+1 SOUR @S1@
+2 PAGE 6
+0 @ICpreis2@ INDI
+1 NAME Louis F. /Preis/
+1 BIRT
+2 DATE 28 OCT 1866
+2 PLAC Chicago, Illinois
+1 DEAT
+2 DATE 18 MAR 1933
+2 PLAC Chicago, Illinois
+1 NOTE Married Charlotte Isabella Capps.
+1 FAMC @F9@
+1 SOUR @S1@
+2 PAGE 6
+1 FAMS @F68@
+0 @ICpreis3@ INDI
+1 NAME Anna /Preis/
+1 BIRT
+2 DATE 11 OCT 1864
+2 PLAC Chicago, Illinois
+1 DEAT
+2 DATE 24 JAN 1926
+2 PLAC Oak Park, Illinois
+1 NOTE Married Alfred G. Lanio.
+1 FAMC @F9@
+1 SOUR @S1@
+2 PAGE 6
+1 FAMS @F69@
+0 @ICpreis4@ INDI
+1 NAME Bertha Katherine /Preis/
+1 BIRT
+2 DATE 14 OCT 1871
+2 PLAC Chicago, Illinois
+1 DEAT
+2 DATE 5 FEB 1940
+2 PLAC Chicago, Illinois
+1 NOTE Married Albert F. Jurgens.
+1 FAMC @F9@
+1 SOUR @S1@
+2 PAGE 6
+1 FAMS @F70@
+0 @ICjohn1@ INDI
+1 NAME Mary Alice /Johnston/
+1 BIRT
+2 DATE 4 NOV 1872
+2 PLAC Illinois
+1 DEAT
+2 DATE 24 MAR 1956
+2 PLAC Illinois
+1 NOTE Married Edward J. Rush July 28, 1891.
+1 FAMC @F13@
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F71@
+0 @ICjohn2@ INDI
+1 NAME Thomas F. /Johnston/ III
+1 BIRT
+2 DATE 23 DEC 1874
+2 PLAC Chicago, Illinois
+1 DEAT
+2 DATE 10 MAR 1948
+2 PLAC Oak Park, Illinois
+1 NOTE 14 Dec 1885 is Ellen Carroll’s birthday. No wedding date appears on page 5.
+1 FAMC @F13@
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F72@
+0 @ICjohn3@ INDI
+1 NAME James Joseph /Johnston/
+1 BIRT
+2 DATE 29 JUL 1877
+2 PLAC Illinois
+1 DEAT
+2 DATE 19 JUL 1945
+2 PLAC Wautoma, Wisconsin
+1 NOTE Married Mildred Mansfield.
+1 FAMC @F13@
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F73@
+0 @ICjohn4@ INDI
+1 NAME John /Johnston/
+1 BIRT
+2 DATE 7 JAN 1881
+1 DEAT
+2 DATE 19 AUG 1883
+1 FAMC @F13@
+1 SOUR @S1@
+2 PAGE 5
+0 @ICjohn5@ INDI
+1 NAME Sarah /Johnston/
+1 BIRT
+2 DATE 6 MAY 1884
+1 DEAT
+2 DATE 31 AUG 1886
+1 FAMC @F13@
+1 SOUR @S1@
+2 PAGE 5
+0 @ICjohn6@ INDI
+1 NAME Helen /Johnston/
+1 BIRT
+2 DATE 17 OCT 1887
+1 DEAT
+2 DATE 26 SEP 1974
+1 NOTE Married Thomas C. O’Brien.
+1 FAMC @F13@
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F74@
+0 @ICjohn7@ INDI
+1 NAME Agatha /Johnston/
+1 BIRT
+2 DATE 12 DEC 1894
+2 PLAC Illinois
+1 DEAT
+2 DATE 15 JUN 1943
+2 PLAC Chicago, Illinois
+1 NOTE Married Charles Pfau.
+1 FAMC @F13@
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F75@
+0 @ICwalsh1@ INDI
+1 NAME John J. /Walsh/
+1 FAMC @F12@
+1 SOUR @S1@
+2 PAGE 7
+0 @ICand1@ INDI
+1 NAME Theresa Carolina /Anderson/
+1 BIRT
+2 DATE 27 APR 1884
+2 PLAC Sweden
+1 DEAT
+2 DATE 3 DEC 1961
+2 PLAC Altadena, California
+1 NOTE Married Hans T. Jensen.
+1 FAMC @F19@
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F76@
+0 @ICand2@ INDI
+1 NAME Freda Elizabeth /Anderson/
+1 BIRT
+2 DATE 6 NOV 1885
+2 PLAC Sweden
+1 DEAT
+2 DATE 29 MAR 1940
+2 PLAC Oak Park, Illinois
+1 FAMC @F19@
+1 SOUR @S1@
+2 PAGE 5
+0 @ICand3@ INDI
+1 NAME Alice Anna /Anderson/
+1 BIRT
+2 DATE 3 OCT 1887
+1 DEAT
+2 DATE 28 OCT 1943
+2 PLAC Oak Park, Illinois
+1 NOTE Married Ernest Frederick Alstrom June 30, 1909.
+1 FAMC @F19@
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F77@
+0 @ICand4@ INDI
+1 NAME Peter John /Anderson/
+1 BIRT
+2 DATE 1 AUG 1889
+2 PLAC Berwyn, Illinois
+1 DEAT
+2 DATE 5 APR 1970
+2 PLAC Berwyn, Illinois
+1 NOTE Married Appolinia Marie Robb February 2, 1916.
+1 FAMC @F19@
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F78@
+0 @ICand5@ INDI
+1 NAME Gustave Emanuel /Anderson/
+1 BIRT
+2 DATE 3 JUN 1891
+1 DEAT
+2 DATE 12 FEB 1895
+1 FAMC @F19@
+1 SOUR @S1@
+2 PAGE 5
+0 @ICand6@ INDI
+1 NAME Teckla Marie /Anderson/
+1 BIRT
+2 DATE 7 AUG 1893
+1 DEAT
+2 DATE 1971
+1 NOTE Married Richard G. Haase.
+1 FAMC @F19@
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F79@
+0 @ICand7@ INDI
+1 NAME Gustave Paul /Anderson/
+1 BIRT
+2 DATE 4 APR 1896
+2 PLAC Illinois
+1 DEAT
+2 DATE 22 MAY 1984
+2 PLAC Amarillo, Texas
+1 NOTE Married Helen Gibbs.
+1 FAMC @F19@
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F80@
+0 @ICand8@ INDI
+1 NAME Gerda Sofia /Anderson/
+1 BIRT
+2 DATE 4 APR 1898
+2 PLAC Berwyn, Illinois
+1 DEAT
+2 DATE 11 FEB 1899
+2 PLAC Berwyn, Illinois
+1 FAMC @F19@
+1 SOUR @S1@
+2 PAGE 5
+0 @ICand9@ INDI
+1 NAME Bernard Leander /Anderson/
+1 BIRT
+2 DATE 7 FEB 1900
+2 PLAC Berwyn, Illinois
+1 DEAT
+2 DATE 1900
+1 FAMC @F19@
+1 SOUR @S1@
+2 PAGE 5
+0 @ICand10@ INDI
+1 NAME Marilyn Eloise /Anderson/
+1 BIRT
+2 DATE 2 JUL 1928
+2 PLAC Melrose Park, Illinois
+1 DEAT
+2 DATE 19 NOV 2001
+2 PLAC Mountain View, California
+1 NOTE Married (1) Charles Ronald Johnson; (2) Joseph Romero.
+1 FAMC @F35@
+1 SOUR @S1@
+2 PAGE 3
+1 FAMS @F81@
+1 FAMS @F82@
+0 @ICand11@ INDI
+1 NAME Gustaf /Anderson/
+1 BIRT
+2 DATE 1858
+1 FAMC @F15@
+1 SOUR @S1@
+2 PAGE 7
+0 @ICand12@ INDI
+1 NAME Aron /Anderson/
+1 BIRT
+2 DATE 1861
+1 FAMC @F15@
+1 SOUR @S1@
+2 PAGE 7
+0 @ICand13@ INDI
+1 NAME Emil /Anderson/
+1 BIRT
+2 DATE 1865
+1 FAMC @F15@
+1 SOUR @S1@
+2 PAGE 7
+0 @ICand14@ INDI
+1 NAME Emma /Anderson/
+1 BIRT
+2 DATE 1874
+1 FAMC @F15@
+1 SOUR @S1@
+2 PAGE 7
+0 @ICkarl1@ INDI
+1 NAME Marie /Karlberg/
+1 BIRT
+2 DATE ABT 1850
+2 PLAC Karlskoga, Sweden
+1 DEAT
+2 DATE 1933
+2 PLAC Sweden
+1 NOTE Married Lund.
+1 FAMC @F18@
+1 SOUR @S1@
+2 PAGE 7
+1 FAMS @F83@
+0 @ICkarl2@ INDI
+1 NAME Christine /Karlberg/
+1 BIRT
+2 DATE 16 JAN 1856
+2 PLAC Karlskoga, Sweden
+1 DEAT
+2 DATE ABT 1892
+2 PLAC Chicago, Illinois
+1 NOTE Married Olof (Andersson) Skoglund March 18, 1876.
+1 FAMC @F18@
+1 SOUR @S1@
+2 PAGE 7
+1 FAMS @F84@
+0 @ICkarl3@ INDI
+1 NAME Mathilda /Karlberg/
+1 BIRT
+2 DATE 9 DEC 1865
+2 PLAC Karlskoga, Sweden
+1 DEAT
+2 DATE 1 JAN 1942
+2 PLAC Chicago, Illinois
+1 NOTE The binder says Mathilda met Peter Walinder. Marriage is unconfirmed.
+1 FAMC @F18@
+1 SOUR @S1@
+2 PAGE 7
+1 NOTE Page 7 links Mathilda Karlberg and Peter Walinder. No marriage confirmed.
+0 @ICkel1@ INDI
+1 NAME William Cosker /Kelly/ Jr.
+1 BIRT
+2 DATE 9 OCT 1896
+2 PLAC Chicago, Illinois
+1 DEAT
+2 DATE 9 OCT 1896
+2 PLAC Chicago, Illinois
+1 FAMC @F34@
+1 SOUR @S1@
+2 PAGE 6
+0 @ICkel2@ INDI
+1 NAME Ruth Lillian /Kelly/
+1 BIRT
+2 DATE 16 DEC 1900
+1 DEAT
+2 DATE 1984
+1 NOTE Married Arthur L. Becker.
+1 FAMC @F34@
+1 SOUR @S1@
+2 PAGE 6
+1 FAMS @F86@
+0 @ICkel3@ INDI
+1 NAME Martha /Kelly/
+1 BIRT
+2 DATE ABT 1857
+2 PLAC Pembroke, Wales
+1 FAMC @F22@
+1 SOUR @S1@
+2 PAGE 8
+0 @ICkel4@ INDI
+1 NAME Martha /Kelly/
+1 BIRT
+2 DATE 29 MAR 1858
+1 FAMC @F22@
+1 SOUR @S1@
+2 PAGE 8
+0 @ICkel5@ INDI
+1 NAME Ellen /Kelly/
+1 BIRT
+2 DATE ABT 1861
+1 FAMC @F22@
+1 SOUR @S1@
+2 PAGE 8
+0 @ICkel6@ INDI
+1 NAME Anna Elizabeth /Kelly/
+1 BIRT
+2 DATE 1863
+2 PLAC Wales
+1 DEAT
+2 DATE 11 JAN 1907
+2 PLAC Pittsburgh, Pennsylvania
+1 NOTE Married Alexander MacKay.
+1 FAMC @F22@
+1 SOUR @S1@
+2 PAGE 8
+1 FAMS @F87@
+0 @ICcos1@ INDI
+1 NAME Thomas /Cosker/
+1 BIRT
+2 DATE ABT 1823
+2 PLAC Dale, Wales
+1 FAMC @F21@
+1 SOUR @S1@
+2 PAGE 8
+0 @ICgeld1@ INDI
+1 NAME Alexander /Geldart/
+1 BIRT
+2 DATE 8 JUL 1835
+2 PLAC Salisbury Parish, New Brunswick
+1 DEAT
+2 DATE 12 NOV 1908
+1 NOTE Married Mary Killam July 8, 1855.
+1 FAMC @F31@
+1 SOUR @S1@
+2 PAGE 9
+1 FAMS @F88@
+0 @ICgeld2@ INDI
+1 NAME Delilah /Geldart/
+1 BIRT
+2 DATE ABT 1837
+2 PLAC Salisbury Parish, New Brunswick
+1 FAMC @F31@
+1 SOUR @S1@
+2 PAGE 9
+0 @ICgeld3@ INDI
+1 NAME Malcolm /Geldart/
+1 BIRT
+2 DATE ABT 1838
+2 PLAC Salisbury Parish, New Brunswick
+1 NOTE Married Dorcas Geldart.
+1 FAMC @F31@
+1 SOUR @S1@
+2 PAGE 9
+1 FAMS @F89@
+0 @ICgeld4@ INDI
+1 NAME Alfred /Geldart/
+1 BIRT
+2 DATE ABT 1841
+2 PLAC Salisbury Parish, New Brunswick
+1 FAMC @F31@
+1 SOUR @S1@
+2 PAGE 9
+0 @ICgeld5@ INDI
+1 NAME Stephen /Geldart/
+1 BIRT
+2 DATE ABT 1850
+2 PLAC Salisbury Parish, New Brunswick
+1 FAMC @F31@
+1 SOUR @S1@
+2 PAGE 9
+0 @ICgeld6@ INDI
+1 NAME Susan /Geldart/
+1 BIRT
+2 DATE ABT 1852
+2 PLAC Salisbury Parish, New Brunswick
+1 DEAT
+2 DATE 1916
+2 PLAC Portsmouth, New Hampshire
+1 NOTE Married Lewis Kinnear.
+1 FAMC @F31@
+1 SOUR @S1@
+2 PAGE 9
+1 FAMS @F90@
+0 @ICgeld7@ INDI
+1 NAME Eleanor /Geldart/
+1 BIRT
+2 DATE 25 AUG 1799
+2 PLAC Coverdale, New Brunswick
+1 DEAT
+2 DATE 14 FEB 1866
+1 NOTE Married George Miller about 1819.
+1 FAMC @F29@
+1 SOUR @S1@
+2 PAGE 9
+1 FAMS @F91@
+0 @ICgeld8@ INDI
+1 NAME Peter /Geldart/
+1 BIRT
+2 DATE 15 SEP 1809
+2 PLAC Elgin, New Brunswick
+1 DEAT
+2 DATE 5 JUL 1892
+2 PLAC Elgin, New Brunswick
+1 FAMC @F29@
+1 SOUR @S1@
+2 PAGE 9
+0 @ICgeld9@ INDI
+1 NAME Robert /Geldart/
+1 BIRT
+2 DATE ABT 1813
+2 PLAC New Brunswick
+1 DEAT
+2 DATE ABT 1866
+1 NOTE The date 14 Mar 1897 belongs to Barbara Steeves’s death. The binder gives no marriage date.
+1 FAMC @F29@
+1 SOUR @S1@
+2 PAGE 9
+1 FAMS @F92@
+0 @ICgeld10@ INDI
+1 NAME Solomon /Geldart/
+1 BIRT
+2 DATE ABT 1814
+2 PLAC Elgin, New Brunswick
+1 FAMC @F29@
+1 SOUR @S1@
+2 PAGE 9
+0 @ICgeld11@ INDI
+1 NAME Michael /Geldart/
+1 BIRT
+2 DATE ABT 1825
+2 PLAC Elgin, New Brunswick
+1 FAMC @F29@
+1 SOUR @S1@
+2 PAGE 9
+0 @ICgeld12@ INDI
+1 NAME Caroline /Geldart/
+1 BIRT
+2 DATE ABT 1827
+2 PLAC Elgin, New Brunswick
+1 FAMC @F29@
+1 SOUR @S1@
+2 PAGE 9
+0 @ICgeld13@ INDI
+1 NAME James /Geldart/
+1 BIRT
+2 DATE 18 MAY 1783
+2 PLAC Pollet River, New Brunswick
+1 DEAT
+2 DATE 16 JUL 1850
+2 PLAC Turtle Creek, New Brunswick
+1 NOTE Married Eleanor Wallace November 17, 1808.
+1 FAMC @F25@
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F93@
+0 @ICgeld14@ INDI
+1 NAME Mary Ellen /Geldart/
+1 BIRT
+2 DATE 1784
+2 PLAC Salisbury Parish, New Brunswick
+1 NOTE Married Robert James Crossman II.
+1 FAMC @F25@
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F94@
+0 @ICgeld15@ INDI
+1 NAME Nancy Ann /Geldart/
+1 BIRT
+2 DATE ABT 1786
+2 PLAC Salisbury Parish, New Brunswick
+1 DEAT
+2 DATE 13 JUN 1816
+2 PLAC New Brunswick
+1 NOTE Married Chalmers Blackney June 13, 1816.
+1 FAMC @F25@
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F95@
+0 @ICgeld16@ INDI
+1 NAME Jonathan /Geldart/
+1 BIRT
+2 DATE ABT 1790
+2 PLAC Salisbury Parish, New Brunswick
+1 NOTE Married (1) Ruth Hopper; (2) Mary Horsman.
+1 FAMC @F25@
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F96@
+1 FAMS @F97@
+0 @ICgeld17@ INDI
+1 NAME Thomas /Geldart/
+1 BIRT
+2 DATE 1792
+2 PLAC Salisbury Parish, New Brunswick
+1 DEAT
+2 DATE 1858
+1 NOTE Married Margaret Horsman.
+1 FAMC @F25@
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F98@
+0 @ICgeld18@ INDI
+1 NAME Charles /Geldart/
+1 BIRT
+2 DATE ABT 1794
+2 PLAC Salisbury Parish, New Brunswick
+1 NOTE Married Abigail Kay.
+1 FAMC @F25@
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F99@
+0 @ICgeld19@ INDI
+1 NAME Sarah /Geldart/
+1 BIRT
+2 DATE ABT 1795
+2 PLAC Salisbury Parish, New Brunswick
+1 DEAT
+2 DATE 1861
+1 NOTE Married James Babcock.
+1 FAMC @F25@
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F100@
+0 @ICgeld20@ INDI
+1 NAME Martha /Geldart/
+1 BIRT
+2 DATE ABT 1796
+2 PLAC Salisbury Parish, New Brunswick
+1 DEAT
+2 DATE 29 JUN 1842
+1 NOTE Married William Parkin.
+1 FAMC @F25@
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F101@
+0 @ICgeld21@ INDI
+1 NAME Margaret Mary /Geldart/
+1 BIRT
+2 DATE ABT 1799
+2 PLAC Salisbury Parish, New Brunswick
+1 NOTE Married Joseph Sears.
+1 FAMC @F25@
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F102@
+0 @ICgeld22@ INDI
+1 NAME Mary Ann /Geldart/
+1 BIRT
+2 DATE 25 NOV 1801
+2 PLAC Salisbury Parish, New Brunswick
+1 DEAT
+2 DATE 7 SEP 1884
+2 PLAC Piccadilly, New Brunswick
+1 NOTE Married John Robinson November 11, 1823.
+1 FAMC @F25@
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F103@
+0 @I32@ INDI
+1 NAME Sven Petter /Boman/
+1 BIRT
+2 DATE 1780
+2 PLAC Kila, Sweden
+1 FAMS @F38@
+1 NOTE Probable parent of Daniel Öij. Birth year and place from Tveta AI:13, page 22.
+1 SOUR @S5@
+1 SOUR @S6@
+1 SOUR @S7@
+0 @I33@ INDI
+1 NAME Cajsa /Andersdotter/
+1 BIRT
+2 DATE 1801
+2 PLAC Tveta, Sweden
+1 FAMS @F38@
+1 NOTE Probable parent of Daniel Öij. Birth year and place from Tveta AI:13, page 22.
+1 SOUR @S5@
+1 SOUR @S6@
+1 SOUR @S7@
+0 @F1@ FAM
+1 HUSB @I16@
+1 WIFE @I17@
+1 CHIL @I8@
+1 NOTE Household member — Sara, 8 Jan 1852 · Mo, Sweden.
+1 NOTE Household member — Sven Peter, 8 May 1857 · Mo, Sweden.
+1 NOTE Household member — Augusta Emilia, 15 Jan 1865 · Laxarby, Sweden.
+1 NOTE Household member — Johanna Serafia, 29 Apr 1867 · Laxarby, Sweden.
+1 NOTE Household member — Axel, 3 Dec 1872 · Laxarby, Sweden.
+1 SOUR @S14@
+1 NOTE The register lists six children. Carl’s birth entry confirms both parents. The five others appear here as household members pending individual birth checks.
+0 @F2@ FAM
+1 HUSB @I18@
+1 WIFE @I19@
+1 CHIL @I9@
+0 @F3@ FAM
+1 HUSB @I8@
+1 WIFE @I9@
+1 CHIL @ICoij1@
+1 CHIL @ICoij2@
+1 CHIL @ICoij3@
+1 CHIL @ICoij4@
+1 CHIL @ICoij5@
+1 CHIL @ICoij6@
+1 CHIL @ICoij7@
+1 CHIL @I4@
+1 CHIL @ICoij8@
+1 CHIL @ICoij9@
+0 @F4@ FAM
+1 HUSB @I40@
+1 WIFE @I41@
+1 CHIL @I20@
+1 NOTE 8 Nov 1854 · Jackson County, Indiana (likely match)
+1 SOUR @S23@
+1 NOTE Proposed daughter Jesse Allsup, married Wesley B. Black.
+0 @F5@ FAM
+1 HUSB @I20@
+1 WIFE @I21@
+1 CHIL @I10@
+1 CHIL @ICalls3@
+1 CHIL @ICalls4@
+1 NOTE The binder lists these children together. Check Anna and Ruth’s mother against original records.
+1 MARR
+2 DATE 13 JUN 1885
+0 @F6@ FAM
+1 HUSB @I22@
+1 WIFE @I23@
+1 CHIL @I11@
+1 CHIL @ICarm1@
+1 CHIL @ICarm2@
+1 CHIL @ICarm3@
+1 CHIL @ICarm4@
+0 @F7@ FAM
+1 HUSB @I10@
+1 WIFE @I11@
+1 CHIL @ICalls1@
+1 CHIL @I5@
+1 CHIL @ICalls2@
+1 NOTE 20 Jun 1910 · St. Louis, Missouri (possible index match)
+1 SOUR @S22@
+0 @F8@ FAM
+1 HUSB @I48@
+1 WIFE @I49@
+1 CHIL @I24@
+0 @F9@ FAM
+1 HUSB @I50@
+1 WIFE @I51@
+1 CHIL @I25@
+1 CHIL @ICpreis1@
+1 CHIL @ICpreis2@
+1 CHIL @ICpreis3@
+1 CHIL @ICpreis4@
+0 @F10@ FAM
+1 HUSB @I24@
+1 WIFE @I25@
+1 CHIL @IChell1@
+1 CHIL @IChell2@
+1 CHIL @I12@
+1 CHIL @IChell3@
+1 MARR
+2 DATE 25 DEC 1879
+2 PLAC Chicago, Illinois
+0 @F11@ FAM
+1 HUSB @I52@
+1 WIFE @I53@
+1 CHIL @I26@
+0 @F12@ FAM
+1 HUSB @I54@
+1 CHIL @I27@
+1 CHIL @ICwalsh1@
+0 @F13@ FAM
+1 HUSB @I26@
+1 WIFE @I27@
+1 CHIL @ICjohn1@
+1 CHIL @ICjohn2@
+1 CHIL @ICjohn3@
+1 CHIL @ICjohn4@
+1 CHIL @ICjohn5@
+1 CHIL @ICjohn6@
+1 CHIL @I13@
+1 CHIL @ICjohn7@
+1 MARR
+2 DATE 2 JAN 1872
+2 PLAC Holy Family Parish
+0 @F14@ FAM
+1 HUSB @I12@
+1 WIFE @I13@
+1 CHIL @IChell4@
+1 CHIL @IChell5@
+1 CHIL @IChell6@
+1 CHIL @IChell7@
+1 CHIL @IChell8@
+1 CHIL @IChell9@
+1 CHIL @I6@
+1 CHIL @IChell10@
+1 MARR
+2 DATE 4 NOV 1908
+2 PLAC Chicago, Illinois
+0 @F15@ FAM
+1 HUSB @I56@
+1 WIFE @I57@
+1 CHIL @I28@
+1 CHIL @ICand11@
+1 CHIL @ICand12@
+1 CHIL @ICand13@
+1 CHIL @ICand14@
+0 @F16@ FAM
+1 HUSB @I116@
+1 CHIL @I58@
+0 @F17@ FAM
+1 HUSB @I118@
+1 WIFE @I119@
+1 CHIL @I59@
+0 @F18@ FAM
+1 HUSB @I58@
+1 WIFE @I59@
+1 CHIL @ICkarl1@
+1 CHIL @ICkarl2@
+1 CHIL @I29@
+1 CHIL @ICkarl3@
+0 @F19@ FAM
+1 HUSB @I28@
+1 WIFE @I29@
+1 CHIL @ICand1@
+1 CHIL @ICand2@
+1 CHIL @ICand3@
+1 CHIL @ICand4@
+1 CHIL @ICand5@
+1 CHIL @ICand6@
+1 CHIL @ICand7@
+1 CHIL @ICand8@
+1 CHIL @I14@
+1 CHIL @ICand9@
+1 MARR
+2 DATE 11 MAR 1882
+2 PLAC Sweden
+0 @F20@ FAM
+1 HUSB @I120@
+1 CHIL @I60@
+0 @F21@ FAM
+1 HUSB @I122@
+1 WIFE @I123@
+1 CHIL @ICcos1@
+1 CHIL @I61@
+0 @F22@ FAM
+1 HUSB @I60@
+1 WIFE @I61@
+1 CHIL @ICkel3@
+1 CHIL @I30@
+1 CHIL @ICkel4@
+1 CHIL @ICkel5@
+1 CHIL @ICkel6@
+1 MARR
+2 DATE 19 FEB 1856
+2 PLAC Pembroke, Wales
+0 @F23@ FAM
+1 HUSB @I1008@
+1 WIFE @I1009@
+1 CHIL @I504@
+0 @F24@ FAM
+1 HUSB @I1010@
+1 CHIL @I505@
+0 @F25@ FAM
+1 HUSB @I504@
+1 WIFE @I505@
+1 CHIL @I252@
+1 CHIL @ICgeld13@
+1 CHIL @ICgeld14@
+1 CHIL @ICgeld15@
+1 CHIL @ICgeld16@
+1 CHIL @ICgeld17@
+1 CHIL @ICgeld18@
+1 CHIL @ICgeld19@
+1 CHIL @ICgeld20@
+1 CHIL @ICgeld21@
+1 CHIL @ICgeld22@
+1 MARR
+2 DATE ABT 1777
+0 @F26@ FAM
+1 HUSB @I1012@
+1 WIFE @I1013@
+1 NOTE Possible child — Peter Lutz. Disputed parentage. Peter’s listed birth precedes the births of both proposed parents.
+1 NOTE Disputed parentage. Peter’s listed birth precedes the births of both proposed parents.
+0 @F27@ FAM
+1 HUSB @I1014@
+1 WIFE @I1015@
+1 NOTE Jacob’s later wife was the widow of Matthias Somers. No child of that union is known. The binder’s Somers entry cannot establish who gave birth to Mary.
+1 SOUR @S40@
+0 @F28@ FAM
+1 HUSB @I506@
+1 WIFE @I507@
+1 CHIL @I253@
+1 MARR
+2 NOTE 1827 · New Brunswick (after the listed birth of Elizabeth)
+0 @F29@ FAM
+1 HUSB @I252@
+1 WIFE @I253@
+1 CHIL @ICgeld7@
+1 CHIL @ICgeld8@
+1 CHIL @I126@
+1 CHIL @ICgeld9@
+1 CHIL @ICgeld10@
+1 CHIL @ICgeld11@
+1 CHIL @ICgeld12@
+1 MARR
+2 DATE ABT 1799
+1 NOTE Additional proposed child — Mary Geldart.
+1 NOTE Additional proposed child — John “Nixon” Geldart.
+1 NOTE Additional proposed child — James Geldart.
+1 NOTE Additional proposed child — William Geldart.
+1 NOTE Additional proposed child — Roseann Geldart.
+1 NOTE Additional proposed child — Elizabeth “Betsy” Geldart.
+1 NOTE Additional proposed child — Nancy Geldart.
+1 SOUR @S21@
+0 @F30@ FAM
+1 HUSB @I254@
+1 WIFE @I255@
+1 CHIL @I127@
+0 @F31@ FAM
+1 HUSB @I126@
+1 WIFE @I127@
+1 CHIL @ICgeld1@
+1 CHIL @ICgeld2@
+1 CHIL @ICgeld3@
+1 CHIL @I63@
+1 CHIL @ICgeld4@
+1 CHIL @ICgeld5@
+1 CHIL @ICgeld6@
+1 MARR
+2 DATE 14 MAY 1831
+2 PLAC Salisbury Parish, New Brunswick
+0 @F32@ FAM
+1 HUSB @I124@
+1 WIFE @I125@
+1 CHIL @I62@
+0 @F33@ FAM
+1 HUSB @I62@
+1 WIFE @I63@
+1 CHIL @I31@
+1 NOTE The binder identifies Edward and Eleanor as Alice’s parents. Page 9 says they met. A marriage is unverified.
+0 @F34@ FAM
+1 HUSB @I30@
+1 WIFE @I31@
+1 CHIL @ICkel1@
+1 CHIL @I15@
+1 CHIL @ICkel2@
+1 MARR
+2 DATE 16 OCT 1895
+2 PLAC Chicago, Illinois
+0 @F35@ FAM
+1 HUSB @I14@
+1 WIFE @I15@
+1 CHIL @I7@
+1 CHIL @ICand10@
+1 MARR
+2 DATE 21 MAR 1923
+2 PLAC Chicago, Illinois
+0 @F36@ FAM
+1 HUSB @I4@
+1 WIFE @I5@
+1 MARR
+2 NOTE March 13, 1943 · Colorado Springs, Colorado
+0 @F37@ FAM
+1 HUSB @I6@
+1 WIFE @I7@
+1 MARR
+2 NOTE July 23, 1951 · Chicago, Illinois
+0 @F38@ FAM
+1 HUSB @I32@
+1 WIFE @I33@
+1 NOTE Probable identification. No record found yet traces Daniel continuously from the Boman household into military service.
+1 SOUR @S3@
+1 SOUR @S4@
+1 SOUR @S5@
+1 SOUR @S6@
+1 SOUR @S7@
+1 NOTE Possible child — Daniel Öij. Probable link to Daniel. The boy’s birthday and parish match the soldier’s. His move into service remains untraced.
+1 NOTE Household member — Carl Petter, 1823 · Tveta, Sweden.
+1 NOTE Household member — Lena Cajsa, 1827 · Tveta, Sweden.
+1 NOTE Household member — Sven, 1829 · Tveta, Sweden.
+1 NOTE Household member — Anders, 1832 · Tveta, Sweden.
+1 NOTE Household member — Maria, 1835 · Tveta, Sweden.
+1 NOTE Probable link to Daniel. The boy’s birthday and parish match the soldier’s. His move into service remains untraced.
+0 @S2@ SOUR
+1 TITL Riksarkivet, Laxarby C:6, image 60, entry 2 (1870)
+1 NOTE https://sok.riksarkivet.se/bildvisning/A0019785_00060
+0 @S3@ SOUR
+1 TITL Riksarkivet, Laxarby AI:24, p. 170 (1866–1870)
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0044591_00171
+0 @S4@ SOUR
+1 TITL Riksarkivet, Laxarby AI:23, p. 136 (1861–1865)
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0044590_00135
+0 @S5@ SOUR
+1 TITL Riksarkivet, Tveta CI:4, image 137 (1825)
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039211_00137
+0 @S6@ SOUR
+1 TITL Riksarkivet, Tveta AI:12, p. 20 (1826–1830)
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039194_00030
+0 @S7@ SOUR
+1 TITL Riksarkivet, Tveta AI:13, p. 22 (1831–1835)
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039195_00032
+0 @S8@ SOUR
+1 TITL Centrala Soldatregistret, Soldatnamn
+1 NOTE https://www.soldatreg.se/indelningsverket/soldatnamn-i-det-yngre-indelningsverket/
+0 @S1@ SOUR
+1 TITL Family history binder pages 2–11
+1 NOTE Transcribed from ten user-provided photographs; not independently fact checked.
+0 @S9@ SOUR
+1 TITL Riksarkivet, Generalmönsterrullor, Tössbo, 1849 · SE/KrA/0023/0/583, image 491
+1 NOTE https://sok.riksarkivet.se/bildvisning/A0028567_00491
+0 @S10@ SOUR
+1 TITL Riksarkivet, Generalmönsterrullor, Tössbo, 1852 · SE/KrA/0023/0/584, image 442
+1 NOTE https://sok.riksarkivet.se/bildvisning/A0028568_00442#?cv=441&xywh=299%2C2139%2C2183%2C1678
+0 @S11@ SOUR
+1 TITL Riksarkivet, Generalmönsterrullor, Tössbo, 1856 · SE/KrA/0023/0/585, image 284
+1 NOTE https://sok.riksarkivet.se/bildvisning/A0028569_00284
+0 @S12@ SOUR
+1 TITL Riksarkivet, Generalmönsterrullor, Tössbo, 1859 · SE/KrA/0023/0/586, image 263
+1 NOTE https://sok.riksarkivet.se/bildvisning/A0028570_00263
+0 @S13@ SOUR
+1 TITL Riksarkivet, Generalmönsterrullor, Tössbo, 1866 · SE/KrA/0023/0/587, image 327
+1 NOTE https://sok.riksarkivet.se/bildvisning/A0028571_00327
+0 @S14@ SOUR
+1 TITL Riksarkivet, Laxarby AI:25, p. 138 • Närsidan, 1871–1875
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0044592_00147
+0 @S15@ SOUR
+1 TITL Riksarkivet, Laxarby F:2, entry 4 • Britta’s death and burial, 1875
+1 NOTE https://sok.riksarkivet.se/bildvisning/A0019146_00056
+0 @S16@ SOUR
+1 TITL Riksarkivet, Laxarby C:5, image 9 • Births in April 1838
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0044603_00009
+0 @S17@ SOUR
+1 TITL Riksarkivet, Laxarby AI:18, p. 165 • Solvik, 1836–1840
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0044585_00182
+0 @IL0@ INDI
+1 NAME Sara
+1 BIRT
+2 DATE 8 JAN 1852
+2 PLAC Mo, Sweden
+1 NOTE Mother unverified. Britta was only 13 when Sara was born.
+1 SOUR @S4@
+1 SOUR @S3@
+1 SOUR @S14@
+1 NOTE Household of Daniel Öij and Britta Andersdotter.
+0 @IL1@ INDI
+1 NAME Sven Peter
+1 BIRT
+2 DATE 8 MAY 1857
+2 PLAC Mo, Sweden
+1 NOTE Mother unverified. Peter may also read Petter.
+1 SOUR @S4@
+1 SOUR @S3@
+1 SOUR @S14@
+1 NOTE Household of Daniel Öij and Britta Andersdotter.
+0 @IL2@ INDI
+1 NAME Augusta Emilia
+1 BIRT
+2 DATE 15 JAN 1865
+2 PLAC Laxarby, Sweden
+1 NOTE Listed in the Närsidan household.
+1 SOUR @S4@
+1 SOUR @S3@
+1 SOUR @S14@
+1 NOTE Household of Daniel Öij and Britta Andersdotter.
+0 @IL3@ INDI
+1 NAME Johanna Serafia
+1 BIRT
+2 DATE 29 APR 1867
+2 PLAC Laxarby, Sweden
+1 NOTE Reading of the second name is tentative.
+1 SOUR @S3@
+1 SOUR @S14@
+1 NOTE Household of Daniel Öij and Britta Andersdotter.
+0 @IL4@ INDI
+1 NAME Axel
+1 BIRT
+2 DATE 3 DEC 1872
+2 PLAC Laxarby, Sweden
+1 NOTE Second name unclear.
+1 SOUR @S14@
+1 NOTE Household of Daniel Öij and Britta Andersdotter.
+0 @IT0@ INDI
+1 NAME Carl Petter
+1 BIRT
+2 DATE 1823
+2 PLAC Tveta, Sweden
+1 NOTE Child in the Billsvik household. Connection to the later soldier is probable.
+1 SOUR @S6@
+1 SOUR @S7@
+1 NOTE Household of Sven Petter Boman and Cajsa Andersdotter.
+0 @IT1@ INDI
+1 NAME Lena Cajsa
+1 BIRT
+2 DATE 1827
+2 PLAC Tveta, Sweden
+1 NOTE Child in the Billsvik household. Connection to the later soldier is probable.
+1 SOUR @S6@
+1 SOUR @S7@
+1 NOTE Household of Sven Petter Boman and Cajsa Andersdotter.
+0 @IT2@ INDI
+1 NAME Sven
+1 BIRT
+2 DATE 1829
+2 PLAC Tveta, Sweden
+1 NOTE Child in the Billsvik household. Connection to the later soldier is probable. Entry crossed out. Reason unknown.
+1 SOUR @S6@
+1 SOUR @S7@
+1 NOTE Household of Sven Petter Boman and Cajsa Andersdotter.
+0 @IT3@ INDI
+1 NAME Anders
+1 BIRT
+2 DATE 1832
+2 PLAC Tveta, Sweden
+1 NOTE Child in the Billsvik household. Connection to the later soldier is probable.
+1 SOUR @S7@
+1 NOTE Household of Sven Petter Boman and Cajsa Andersdotter.
+0 @IT4@ INDI
+1 NAME Maria
+1 BIRT
+2 DATE 1835
+2 PLAC Tveta, Sweden
+1 NOTE Child in the Billsvik household. Connection to the later soldier is probable.
+1 SOUR @S7@
+1 NOTE Household of Sven Petter Boman and Cajsa Andersdotter.
+0 @IV0@ INDI
+1 NAME Anders /Amundsson/
+1 BIRT
+2 DATE 9 JUL 1799
+2 PLAC Laxarby, Sweden
+1 NOTE Solvik household. Dates and name readings are provisional.
+1 SOUR @S16@
+1 SOUR @S17@
+1 FAMS @F39@
+0 @IV1@ INDI
+1 NAME Andersdotter (given name uncertain)
+1 BIRT
+2 DATE 29 AUG 1811
+2 PLAC Laxarby, Sweden
+1 NOTE Solvik household. Dates and name readings are provisional. The mother’s first name is difficult to distinguish. Compare the two scans.
+1 SOUR @S16@
+1 SOUR @S17@
+1 FAMS @F39@
+0 @IV2@ INDI
+1 NAME Maria Lisa
+1 BIRT
+2 DATE 26 JUN 1832
+2 PLAC Laxarby, Sweden
+1 NOTE Solvik household. Dates and name readings are provisional.
+1 SOUR @S16@
+1 SOUR @S17@
+1 NOTE Possible parents — Anders Amundsson and Andersdotter (given name uncertain). Likely family of Britta. Her birth date and village match. The readings of her parents’ names need confirmation.
+0 @IV3@ INDI
+1 NAME Anders
+1 BIRT
+2 DATE 24 FEB 1835
+2 PLAC Laxarby, Sweden
+1 NOTE Solvik household. Dates and name readings are provisional.
+1 SOUR @S16@
+1 SOUR @S17@
+1 NOTE Possible parents — Anders Amundsson and Andersdotter (given name uncertain). Likely family of Britta. Her birth date and village match. The readings of her parents’ names need confirmation.
+0 @IM0@ INDI
+1 NAME Christine
+1 SOUR @S1@
+2 PAGE 2
+1 NOTE Surname unrecorded.
+1 FAMS @F40@
+0 @IM1@ INDI
+1 NAME Jerome C. /Hunt/
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F41@
+0 @IM2@ INDI
+1 NAME Roger /Stevens/
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F42@
+0 @IM3@ INDI
+1 NAME Laura /Crump/
+1 SOUR @S1@
+2 PAGE 6
+1 FAMS @F43@
+0 @IM4@ INDI
+1 NAME Theodore Edward /Luetz/
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F44@
+0 @IM5@ INDI
+1 NAME Ernst /Draheim/
+1 SOUR @S1@
+2 PAGE 6
+1 FAMS @F45@
+0 @IM6@ INDI
+1 NAME Levi /Redden/
+1 SOUR @S1@
+2 PAGE 9
+1 FAMS @F46@
+0 @IM7@ INDI
+1 NAME Arvid Emanuel /Adolphson/
+1 BIRT
+2 DATE 1 MAR 1889
+2 PLAC Monsteras, Sweden
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F47@
+0 @IM8@ INDI
+1 NAME Clarence /Mellenberndt/
+1 BIRT
+2 DATE 13 MAY 1892
+2 PLAC Illinois
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F48@
+0 @IM9@ INDI
+1 NAME Henry G. /Anderson/
+1 BIRT
+2 DATE 30 APR 1899
+2 PLAC Norway
+1 DEAT
+2 DATE JUL 1975
+2 PLAC Spooner, Wisconsin
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F49@
+0 @IM10@ INDI
+1 NAME Richard C. /Anderson/
+1 BIRT
+2 DATE 27 JAN 1903
+1 DEAT
+2 DATE 11 MAR 1979
+2 PLAC Rockford, Illinois
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F50@
+0 @IM11@ INDI
+1 NAME Nettie /Martin/
+1 BIRT
+2 DATE 10 MAR 1909
+1 DEAT
+2 DATE JAN 1984
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F51@
+0 @IM12@ INDI
+1 NAME Velma L. /Beverlin/
+1 BIRT
+2 DATE 4 AUG 1913
+1 DEAT
+2 DATE 29 OCT 1992
+2 PLAC Rockford, Illinois
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F52@
+0 @IM13@ INDI
+1 NAME Roy W. /Swenson/
+1 BIRT
+2 DATE 27 MAR 1905
+1 DEAT
+2 DATE 17 NOV 1989
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F53@
+0 @IM14@ INDI
+1 NAME Charles /Whitaker/
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F54@
+0 @IM15@ INDI
+1 NAME Maurice /Clawson/
+1 SOUR @S1@
+2 PAGE 2
+1 NOTE The date 1 Apr 1963 follows the second marriage. Attribution uncertain.
+1 FAMS @F55@
+0 @IM16@ INDI
+1 NAME Ryan /Henderson/
+1 SOUR @S1@
+2 PAGE 2
+1 FAMS @F56@
+0 @IM17@ INDI
+1 NAME Anna Marie /Buddenhagen/
+1 BIRT
+2 DATE 24 MAY 1880
+2 PLAC Shelby County, Illinois
+1 DEAT
+2 DATE 27 JAN 1964
+2 PLAC Colorado Springs, Colorado
+1 SOUR @S1@
+2 PAGE 4
+1 FAMS @F57@
+0 @IM18@ INDI
+1 NAME Mildred E. /Logue/
+1 BIRT
+2 DATE 20 JUL 1893
+2 PLAC Missouri
+1 DEAT
+2 DATE 4 OCT 1968
+2 PLAC Los Angeles, California
+1 SOUR @S1@
+2 PAGE 4
+1 FAMS @F58@
+0 @IM19@ INDI
+1 NAME Gertrude Barbara /Moeller/
+1 BIRT
+2 DATE 26 APR 1897
+2 PLAC Missouri
+1 DEAT
+2 DATE 31 MAR 1970
+2 PLAC Orange County, California
+1 SOUR @S1@
+2 PAGE 4
+1 FAMS @F59@
+0 @IM20@ INDI
+1 NAME Catherine “Kate” /Baller/
+1 BIRT
+2 DATE 25 NOV 1889
+2 PLAC Illinois
+1 DEAT
+2 DATE 17 AUG 1965
+2 PLAC Los Angeles, California
+1 SOUR @S1@
+2 PAGE 4
+1 FAMS @F60@
+0 @IM21@ INDI
+1 NAME Stella /Koziel/
+1 BIRT
+2 DATE 3 APR 1909
+2 PLAC Chicago, Illinois
+1 DEAT
+2 DATE 29 JAN 1993
+1 SOUR @S1@
+2 PAGE 3
+1 FAMS @F61@
+0 @IM22@ INDI
+1 NAME Carl Edwin /Taeschner/
+1 BIRT
+2 DATE 10 AUG 1907
+1 DEAT
+2 DATE 30 NOV 1993
+2 PLAC Hinsdale, Illinois
+1 SOUR @S1@
+2 PAGE 3
+1 FAMS @F62@
+0 @IM23@ INDI
+1 NAME Irwin W. /Stech/
+1 BIRT
+2 DATE 27 NOV 1908
+1 DEAT
+2 DATE 23 APR 1979
+2 PLAC Van Buren, Michigan
+1 SOUR @S1@
+2 PAGE 3
+1 FAMS @F63@
+0 @IM24@ INDI
+1 NAME Marie Claire /Dybas/
+1 BIRT
+2 DATE 21 APR 1918
+2 PLAC Chicago, Illinois
+1 DEAT
+2 DATE 25 JUL 1984
+2 PLAC North Ft. Myers, Florida
+1 SOUR @S1@
+2 PAGE 3
+1 FAMS @F64@
+0 @IM25@ INDI
+1 NAME Barbara Gale /Perry/
+1 BIRT
+2 DATE 1939
+1 SOUR @S1@
+2 PAGE 3
+1 FAMS @F65@
+0 @IM26@ INDI
+1 NAME Charles Robert /Kniskern/
+1 BIRT
+2 DATE 9 JUN 1921
+2 PLAC Berwyn, Illinois
+1 DEAT
+2 DATE 26 SEP 1966
+2 PLAC Chetek, Wisconsin
+1 SOUR @S1@
+2 PAGE 3
+1 FAMS @F66@
+0 @IM27@ INDI
+1 NAME Vlasta /Bisek/
+1 BIRT
+2 DATE 1930
+1 SOUR @S1@
+2 PAGE 3
+1 FAMS @F67@
+0 @IM28@ INDI
+1 NAME Charlotte Isabella /Capps/
+1 BIRT
+2 DATE 19 OCT 1870
+2 PLAC Illinois
+1 DEAT
+2 DATE 25 DEC 1945
+2 PLAC Chicago, Illinois
+1 SOUR @S1@
+2 PAGE 6
+1 FAMS @F68@
+0 @IM29@ INDI
+1 NAME Alfred G. /Lanio/
+1 BIRT
+2 DATE ABT 1858
+2 PLAC New York
+1 DEAT
+2 DATE 11 NOV 1932
+2 PLAC Forest Park, Illinois
+1 SOUR @S1@
+2 PAGE 6
+1 FAMS @F69@
+0 @IM30@ INDI
+1 NAME Albert F. /Jurgens/
+1 BIRT
+2 DATE AUG 1866
+1 DEAT
+2 DATE 29 JAN 1944
+2 PLAC Chicago, Illinois
+1 SOUR @S1@
+2 PAGE 6
+1 FAMS @F70@
+0 @IM31@ INDI
+1 NAME Edward J. /Rush/
+1 BIRT
+2 DATE ABT 1868
+2 PLAC Illinois
+1 DEAT
+2 DATE 9 OCT 1934
+2 PLAC Illinois
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F71@
+0 @IM32@ INDI
+1 NAME Ellen /Carroll/
+1 BIRT
+2 DATE 14 DEC 1885
+2 PLAC Chicago, Illinois
+1 DEAT
+2 DATE 29 JUL 1961
+2 PLAC Berwyn, Illinois
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F72@
+0 @IM33@ INDI
+1 NAME Mildred /Mansfield/
+1 BIRT
+2 DATE ABT 1883
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F73@
+0 @IM34@ INDI
+1 NAME Thomas C. /O’Brien/
+1 BIRT
+2 DATE ABT 1887
+1 DEAT
+2 DATE 30 JUL 1954
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F74@
+0 @IM35@ INDI
+1 NAME Charles /Pfau/
+1 BIRT
+2 DATE ABT 1891
+2 PLAC Illinois
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F75@
+0 @IM36@ INDI
+1 NAME Hans T. /Jensen/
+1 BIRT
+2 DATE 19 SEP 1881
+2 PLAC Denmark
+1 DEAT
+2 DATE 3 DEC 1961
+2 PLAC Altadena, California
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F76@
+0 @IM37@ INDI
+1 NAME Ernest Frederick /Alstrom/
+1 BIRT
+2 DATE ABT 1882
+2 PLAC Illinois
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F77@
+0 @IM38@ INDI
+1 NAME Appolinia Marie /Robb/
+1 BIRT
+2 DATE 23 MAY 1894
+1 DEAT
+2 DATE 23 APR 1971
+2 PLAC Downers Grove, Illinois
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F78@
+0 @IM39@ INDI
+1 NAME Richard G. /Haase/
+1 BIRT
+2 DATE ABT 1893
+2 PLAC Iowa
+1 DEAT
+2 DATE 10 SEP 1942
+2 PLAC Oak Park, Illinois
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F79@
+0 @IM40@ INDI
+1 NAME Helen /Gibbs/
+1 BIRT
+2 DATE 2 APR 1893
+2 PLAC Wisconsin
+1 DEAT
+2 DATE 25 OCT 1943
+2 PLAC Oak Park, Illinois
+1 SOUR @S1@
+2 PAGE 5
+1 FAMS @F80@
+0 @IM41@ INDI
+1 NAME Charles Ronald /Johnson/
+1 BIRT
+2 DATE 1927
+1 SOUR @S1@
+2 PAGE 3
+1 FAMS @F81@
+0 @IM42@ INDI
+1 NAME Joseph /Romero/
+1 BIRT
+2 DATE 1926
+1 SOUR @S1@
+2 PAGE 3
+1 FAMS @F82@
+0 @IM43@ INDI
+1 NAME /Lund/
+1 SOUR @S1@
+2 PAGE 7
+1 NOTE Only Lund is recorded.
+1 FAMS @F83@
+0 @IM44@ INDI
+1 NAME Olof (Andersson) /Skoglund/
+1 BIRT
+2 DATE 22 JUN 1849
+2 PLAC Karlskoga, Sweden
+1 DEAT
+2 DATE 15 SEP 1922
+2 PLAC Chicago, Illinois
+1 SOUR @S1@
+2 PAGE 7
+1 FAMS @F84@
+0 @IM45@ INDI
+1 NAME Peter /Walinder/
+1 BIRT
+2 DATE 30 OCT 1862
+2 PLAC Sweden
+1 DEAT
+2 DATE 25 NOV 1937
+2 PLAC Chicago, Illinois
+1 SOUR @S1@
+2 PAGE 7
+1 NOTE Page 7 links Mathilda Karlberg and Peter Walinder. No marriage confirmed.
+0 @IM46@ INDI
+1 NAME Arthur L. /Becker/
+1 SOUR @S1@
+2 PAGE 6
+1 FAMS @F86@
+0 @IM47@ INDI
+1 NAME Alexander /MacKay/
+1 BIRT
+2 DATE MAY 1859
+2 PLAC Scotland
+1 DEAT
+2 DATE 15 OCT 1915
+2 PLAC Pittsburgh, Pennsylvania
+1 SOUR @S1@
+2 PAGE 8
+1 FAMS @F87@
+0 @IM48@ INDI
+1 NAME Mary /Killam/
+1 BIRT
+2 DATE 12 MAY 1838
+1 SOUR @S1@
+2 PAGE 9
+1 FAMS @F88@
+0 @IM49@ INDI
+1 NAME Dorcas /Geldart/
+1 SOUR @S1@
+2 PAGE 9
+1 FAMS @F89@
+0 @IM50@ INDI
+1 NAME Lewis /Kinnear/
+1 BIRT
+2 DATE ABT 1851
+2 PLAC New Hampshire
+1 SOUR @S1@
+2 PAGE 9
+1 FAMS @F90@
+0 @IM51@ INDI
+1 NAME George /Miller/
+1 BIRT
+2 DATE 24 AUG 1790
+2 PLAC Coverdale, New Brunswick
+1 SOUR @S1@
+2 PAGE 9
+1 FAMS @F91@
+0 @IM52@ INDI
+1 NAME Barbara /Steeves/
+1 BIRT
+2 DATE 15 APR 1818
+1 DEAT
+2 DATE 14 MAR 1897
+1 SOUR @S1@
+2 PAGE 9
+1 FAMS @F92@
+0 @IM53@ INDI
+1 NAME Eleanor /Wallace/
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F93@
+0 @IM54@ INDI
+1 NAME Robert James Crossman II
+1 BIRT
+2 DATE 1778
+2 PLAC Salisbury Parish, New Brunswick
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F94@
+0 @IM55@ INDI
+1 NAME Chalmers /Blackney/
+1 BIRT
+2 DATE 1773
+2 PLAC Cuffytown Creek, South Carolina
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F95@
+0 @IM56@ INDI
+1 NAME Ruth /Hopper/
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F96@
+0 @IM57@ INDI
+1 NAME Mary /Horsman/
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F97@
+0 @IM58@ INDI
+1 NAME Margaret /Horsman/
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F98@
+0 @IM59@ INDI
+1 NAME Abigail /Kay/
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F99@
+0 @IM60@ INDI
+1 NAME James /Babcock/
+1 BIRT
+2 DATE ABT 1788
+1 DEAT
+2 DATE 8 FEB 1868
+2 PLAC Petitcodiac, New Brunswick
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F100@
+0 @IM61@ INDI
+1 NAME William /Parkin/
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F101@
+0 @IM62@ INDI
+1 NAME Joseph /Sears/
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F102@
+0 @IM63@ INDI
+1 NAME John /Robinson/
+1 SOUR @S1@
+2 PAGE 10
+1 FAMS @F103@
+0 @IE@ INDI
+1 NAME Eric /Oij/
+1 NOTE Family tree owner. The binder photographs begin with entry 4. The names of the two intervening parents and the identity of entry 1 are unverified.
+0 @F39@ FAM
+1 HUSB @IV0@
+1 WIFE @IV1@
+1 NOTE Possible child — Maria Lisa. Likely family of Britta. Her birth date and village match. The readings of her parents’ names need confirmation.
+1 NOTE Possible child — Anders. Likely family of Britta. Her birth date and village match. The readings of her parents’ names need confirmation.
+1 NOTE Possible child — Britta Andersdotter. Likely family of Britta. Her birth date and village match. The readings of her parents’ names need confirmation.
+1 SOUR @S17@
+1 NOTE Likely family of Britta. Her birth date and village match. The readings of her parents’ names need confirmation.
+0 @F40@ FAM
+1 HUSB @I4@
+1 WIFE @IM0@
+1 SOUR @S1@
+2 PAGE 2
+1 MARR
+2 DATE 28 AUG 1937
+0 @F41@ FAM
+1 HUSB @IM1@
+1 WIFE @I5@
+1 SOUR @S1@
+2 PAGE 2
+0 @F42@ FAM
+1 HUSB @IM2@
+1 WIFE @I5@
+1 SOUR @S1@
+2 PAGE 2
+1 MARR
+2 DATE 12 JUL 1980
+0 @F43@ FAM
+1 HUSB @I20@
+1 WIFE @IM3@
+1 SOUR @S1@
+2 PAGE 6
+1 MARR
+2 DATE ABT 1886
+0 @F44@ FAM
+1 HUSB @IM4@
+1 WIFE @I13@
+1 SOUR @S1@
+2 PAGE 5
+1 MARR
+2 DATE 1932
+0 @F45@ FAM
+1 HUSB @IM5@
+1 WIFE @I25@
+1 SOUR @S1@
+2 PAGE 6
+0 @F46@ FAM
+1 HUSB @IM6@
+1 WIFE @I63@
+1 SOUR @S1@
+2 PAGE 9
+0 @F47@ FAM
+1 HUSB @IM7@
+1 WIFE @ICoij2@
+1 SOUR @S1@
+2 PAGE 2
+1 MARR
+2 DATE ABT 1920
+0 @F48@ FAM
+1 HUSB @IM8@
+1 WIFE @ICoij3@
+1 SOUR @S1@
+2 PAGE 2
+1 MARR
+2 DATE ABT 1929
+0 @F49@ FAM
+1 HUSB @IM9@
+1 WIFE @ICoij5@
+1 SOUR @S1@
+2 PAGE 2
+1 MARR
+2 DATE 31 OCT 1925
+2 PLAC Rockford, Illinois
+0 @F50@ FAM
+1 HUSB @IM10@
+1 WIFE @ICoij6@
+1 SOUR @S1@
+2 PAGE 2
+0 @F51@ FAM
+1 HUSB @ICoij7@
+1 WIFE @IM11@
+1 SOUR @S1@
+2 PAGE 2
+0 @F52@ FAM
+1 HUSB @ICoij8@
+1 WIFE @IM12@
+1 SOUR @S1@
+2 PAGE 2
+0 @F53@ FAM
+1 HUSB @IM13@
+1 WIFE @ICoij9@
+1 SOUR @S1@
+2 PAGE 2
+0 @F54@ FAM
+1 HUSB @IM14@
+1 WIFE @ICalls1@
+1 SOUR @S1@
+2 PAGE 2
+0 @F55@ FAM
+1 HUSB @IM15@
+1 WIFE @ICalls1@
+1 SOUR @S1@
+2 PAGE 2
+0 @F56@ FAM
+1 HUSB @IM16@
+1 WIFE @ICalls2@
+1 SOUR @S1@
+2 PAGE 2
+0 @F57@ FAM
+1 HUSB @ICarm1@
+1 WIFE @IM17@
+1 SOUR @S1@
+2 PAGE 4
+0 @F58@ FAM
+1 HUSB @ICarm2@
+1 WIFE @IM18@
+1 SOUR @S1@
+2 PAGE 4
+0 @F59@ FAM
+1 HUSB @ICarm3@
+1 WIFE @IM19@
+1 SOUR @S1@
+2 PAGE 4
+0 @F60@ FAM
+1 HUSB @IChell2@
+1 WIFE @IM20@
+1 SOUR @S1@
+2 PAGE 4
+0 @F61@ FAM
+1 HUSB @IChell4@
+1 WIFE @IM21@
+1 SOUR @S1@
+2 PAGE 3
+1 MARR
+2 DATE 9 APR 1930
+0 @F62@ FAM
+1 HUSB @IM22@
+1 WIFE @IChell5@
+1 SOUR @S1@
+2 PAGE 3
+1 MARR
+2 DATE 7 OCT 1933
+0 @F63@ FAM
+1 HUSB @IM23@
+1 WIFE @IChell7@
+1 SOUR @S1@
+2 PAGE 3
+1 MARR
+2 DATE DEC 1933
+0 @F64@ FAM
+1 HUSB @IChell8@
+1 WIFE @IM24@
+1 SOUR @S1@
+2 PAGE 3
+1 MARR
+2 DATE 2 SEP 1939
+2 PLAC Chicago, Illinois
+0 @F65@ FAM
+1 HUSB @IChell8@
+1 WIFE @IM25@
+1 SOUR @S1@
+2 PAGE 3
+1 MARR
+2 DATE 16 JUN 1987
+2 PLAC Las Vegas, Nevada
+0 @F66@ FAM
+1 HUSB @IM26@
+1 WIFE @IChell9@
+1 SOUR @S1@
+2 PAGE 3
+1 MARR
+2 DATE 5 MAY 1942
+2 PLAC Muscatine, Iowa
+0 @F67@ FAM
+1 HUSB @IChell10@
+1 WIFE @IM27@
+1 SOUR @S1@
+2 PAGE 3
+1 MARR
+2 DATE 25 AUG 1948
+0 @F68@ FAM
+1 HUSB @ICpreis2@
+1 WIFE @IM28@
+1 SOUR @S1@
+2 PAGE 6
+1 MARR
+2 DATE 26 SEP 1895
+2 PLAC Cook County, Illinois
+0 @F69@ FAM
+1 HUSB @IM29@
+1 WIFE @ICpreis3@
+1 SOUR @S1@
+2 PAGE 6
+1 MARR
+2 DATE 1 OCT 1882
+2 PLAC Cook County, Illinois
+0 @F70@ FAM
+1 HUSB @IM30@
+1 WIFE @ICpreis4@
+1 SOUR @S1@
+2 PAGE 6
+1 MARR
+2 DATE 1 JAN 1895
+2 PLAC Cook County, Illinois
+0 @F71@ FAM
+1 HUSB @IM31@
+1 WIFE @ICjohn1@
+1 SOUR @S1@
+2 PAGE 5
+1 MARR
+2 DATE 28 JUL 1891
+2 PLAC Cook County, Illinois
+0 @F72@ FAM
+1 HUSB @ICjohn2@
+1 WIFE @IM32@
+1 SOUR @S1@
+2 PAGE 5
+0 @F73@ FAM
+1 HUSB @ICjohn3@
+1 WIFE @IM33@
+1 SOUR @S1@
+2 PAGE 5
+1 MARR
+2 DATE BET 1903 AND 1904
+0 @F74@ FAM
+1 HUSB @IM34@
+1 WIFE @ICjohn6@
+1 SOUR @S1@
+2 PAGE 5
+1 MARR
+2 DATE ABT 1914
+0 @F75@ FAM
+1 HUSB @IM35@
+1 WIFE @ICjohn7@
+1 SOUR @S1@
+2 PAGE 5
+0 @F76@ FAM
+1 HUSB @IM36@
+1 WIFE @ICand1@
+1 SOUR @S1@
+2 PAGE 5
+1 MARR
+2 DATE 11 OCT 1919
+0 @F77@ FAM
+1 HUSB @IM37@
+1 WIFE @ICand3@
+1 SOUR @S1@
+2 PAGE 5
+1 MARR
+2 DATE 30 JUN 1909
+0 @F78@ FAM
+1 HUSB @ICand4@
+1 WIFE @IM38@
+1 SOUR @S1@
+2 PAGE 5
+1 MARR
+2 DATE 2 FEB 1916
+2 PLAC Wheaton, Illinois
+0 @F79@ FAM
+1 HUSB @IM39@
+1 WIFE @ICand6@
+1 SOUR @S1@
+2 PAGE 5
+1 MARR
+2 DATE ABT 1916
+0 @F80@ FAM
+1 HUSB @ICand7@
+1 WIFE @IM40@
+1 SOUR @S1@
+2 PAGE 5
+0 @F81@ FAM
+1 HUSB @IM41@
+1 WIFE @ICand10@
+1 SOUR @S1@
+2 PAGE 3
+1 MARR
+2 DATE 23 JUN 1951
+2 PLAC Berwyn, Illinois
+0 @F82@ FAM
+1 HUSB @IM42@
+1 WIFE @ICand10@
+1 SOUR @S1@
+2 PAGE 3
+1 MARR
+2 DATE ABT 1962
+0 @F83@ FAM
+1 HUSB @IM43@
+1 WIFE @ICkarl1@
+1 SOUR @S1@
+2 PAGE 7
+0 @F84@ FAM
+1 HUSB @IM44@
+1 WIFE @ICkarl2@
+1 SOUR @S1@
+2 PAGE 7
+1 MARR
+2 DATE 18 MAR 1876
+2 PLAC Karlskoga, Sweden
+0 @F86@ FAM
+1 HUSB @IM46@
+1 WIFE @ICkel2@
+1 SOUR @S1@
+2 PAGE 6
+0 @F87@ FAM
+1 HUSB @IM47@
+1 WIFE @ICkel6@
+1 SOUR @S1@
+2 PAGE 8
+1 MARR
+2 DATE ABT 1887
+0 @F88@ FAM
+1 HUSB @ICgeld1@
+1 WIFE @IM48@
+1 SOUR @S1@
+2 PAGE 9
+1 MARR
+2 DATE 8 JUL 1855
+0 @F89@ FAM
+1 HUSB @ICgeld3@
+1 WIFE @IM49@
+1 SOUR @S1@
+2 PAGE 9
+0 @F90@ FAM
+1 HUSB @IM50@
+1 WIFE @ICgeld6@
+1 SOUR @S1@
+2 PAGE 9
+0 @F91@ FAM
+1 HUSB @IM51@
+1 WIFE @ICgeld7@
+1 SOUR @S1@
+2 PAGE 9
+1 MARR
+2 DATE ABT 1819
+0 @F92@ FAM
+1 HUSB @ICgeld9@
+1 WIFE @IM52@
+1 SOUR @S1@
+2 PAGE 9
+0 @F93@ FAM
+1 HUSB @ICgeld13@
+1 WIFE @IM53@
+1 SOUR @S1@
+2 PAGE 10
+1 MARR
+2 DATE 17 NOV 1808
+0 @F94@ FAM
+1 HUSB @IM54@
+1 WIFE @ICgeld14@
+1 SOUR @S1@
+2 PAGE 10
+0 @F95@ FAM
+1 HUSB @IM55@
+1 WIFE @ICgeld15@
+1 SOUR @S1@
+2 PAGE 10
+1 MARR
+2 DATE 13 JUN 1816
+2 PLAC Salisbury, New Brunswick
+0 @F96@ FAM
+1 HUSB @ICgeld16@
+1 WIFE @IM56@
+1 SOUR @S1@
+2 PAGE 10
+1 MARR
+2 DATE 11 MAY 1818
+0 @F97@ FAM
+1 HUSB @ICgeld16@
+1 WIFE @IM57@
+1 SOUR @S1@
+2 PAGE 10
+1 MARR
+2 DATE 28 JUN 1825
+0 @F98@ FAM
+1 HUSB @ICgeld17@
+1 WIFE @IM58@
+1 SOUR @S1@
+2 PAGE 10
+1 MARR
+2 DATE 27 OCT 1832
+0 @F99@ FAM
+1 HUSB @ICgeld18@
+1 WIFE @IM59@
+1 SOUR @S1@
+2 PAGE 10
+1 MARR
+2 DATE 2 JAN 1823
+0 @F100@ FAM
+1 HUSB @IM60@
+1 WIFE @ICgeld19@
+1 SOUR @S1@
+2 PAGE 10
+1 MARR
+2 DATE 14 APR 1811
+0 @F101@ FAM
+1 HUSB @IM61@
+1 WIFE @ICgeld20@
+1 SOUR @S1@
+2 PAGE 10
+0 @F102@ FAM
+1 HUSB @IM62@
+1 WIFE @ICgeld21@
+1 SOUR @S1@
+2 PAGE 10
+1 MARR
+2 DATE 19 OCT 1818
+0 @F103@ FAM
+1 HUSB @IM63@
+1 WIFE @ICgeld22@
+1 SOUR @S1@
+2 PAGE 10
+1 MARR
+2 DATE 11 NOV 1823
+0 @S18@ SOUR
+1 TITL Lutz Mountain Heritage Museum • Early Permanent Settlers of Moncton
+1 NOTE https://lutzmtnheritage.ca/research/genealogy/
+0 @S19@ SOUR
+1 TITL Descendants of Johann Wilhelm Lutz • generations 1–3
+1 NOTE https://www.pekarske.name/docs/Johann-Lutz.pdf
+0 @S20@ SOUR
+1 TITL Our Genealogy • Georg Michael Lutz, source 185 cites the museum
+1 NOTE https://www.ourgenealogy.ca/ps03/ps03_229.html
+0 @S21@ SOUR
+1 TITL Bannisters and Kin • Geldart descendants, generation 3
+1 NOTE https://bannistersandkin.ca/ancestors/Geldart/pafg03.htm
+0 @IG1@ INDI
+1 NAME Georg Michael /Lutz/
+1 BIRT
+2 DATE 7 APR 1723
+2 PLAC Kreuzwertheim, Germany
+1 DEAT
+2 DATE 1794
+2 PLAC New Brunswick
+1 NOTE Candidate father. The museum calls him Michael. His family reached Philadelphia in 1752 and the Moncton area in 1766. The binder’s Michael has incompatible dates.
+1 SOUR @S18@
+1 SOUR @S19@
+1 SOUR @S20@
+1 FAMS @F105@
+1 NOTE Proposed parents — Johann Wilhelm Lutz and Maria Barbara Muller.
+0 @IG2@ INDI
+1 NAME Anna Walburgis /Weissler/
+1 NOTE Candidate mother. Also indexed as Anna Walpurgis Wiessler or Anna Walburga Wiessler. Estimates of her birth year vary.
+1 SOUR @S18@
+1 SOUR @S19@
+1 SOUR @S20@
+1 FAMS @F105@
+0 @IG3@ INDI
+1 NAME Johann Wilhelm /Lutz/
+1 BIRT
+2 DATE 23 DEC 1691
+2 PLAC Kreuzwertheim, Germany
+1 DEAT
+2 DATE 19 JAN 1775
+2 PLAC Kreuzwertheim, Germany
+1 NOTE Proposed earlier generation from a compiled family history. Verify against parish entries.
+1 SOUR @S19@
+1 FAMS @F106@
+1 NOTE The local register spans the reported dates. No scan was inspected for this proposed generation.
+1 SOUR @S37@
+0 @IG4@ INDI
+1 NAME Maria Barbara /Muller/
+1 BIRT
+2 DATE 21 OCT 1694
+2 PLAC Bavaria, Germany
+1 DEAT
+2 DATE 29 NOV 1780
+2 PLAC Kreuzwertheim, Germany
+1 NOTE Proposed earlier generation. Search Müller as well as Muller.
+1 SOUR @S19@
+1 FAMS @F106@
+0 @IG5@ INDI
+1 NAME Anna Catharina /Lutz/
+1 BIRT
+2 DATE 11 JAN 1749
+2 PLAC Kreuzwertheim, Germany
+1 NOTE The museum names her as Peter’s older sister on the 1752 voyage.
+1 SOUR @S18@
+1 SOUR @S19@
+1 FAMC @F105@
+0 @IG6@ INDI
+1 NAME Margaret /Lutz/
+1 NOTE The museum places her birth in Philadelphia. The compiled genealogy places it in Germany. Birthplace unresolved.
+1 SOUR @S18@
+1 SOUR @S19@
+1 FAMC @F105@
+0 @IG7@ INDI
+1 NAME John /Lutz/
+1 NOTE The museum places his birth in Philadelphia. The compiled genealogy places it in Germany. Birthplace unresolved.
+1 SOUR @S18@
+1 SOUR @S19@
+1 FAMC @F105@
+0 @F105@ FAM
+1 HUSB @IG1@
+1 WIFE @IG2@
+1 MARR
+2 DATE 17 NOV 1747
+2 PLAC Kreuzwertheim, Germany
+1 NOTE Museum account. The Peter born in 1751 is a strong match. The connection to Mary Ricker’s husband still needs original evidence.
+1 SOUR @S18@
+1 SOUR @S19@
+1 SOUR @S20@
+1 CHIL @IG5@
+1 NOTE Proposed child — Peter Lutz. See linked source notes.
+1 CHIL @IG6@
+1 CHIL @IG7@
+0 @F106@ FAM
+1 HUSB @IG3@
+1 WIFE @IG4@
+1 MARR
+2 DATE 6 NOV 1714
+1 NOTE Earlier generation from one compiled genealogy. The proposed link to Michael needs a parish record.
+1 SOUR @S19@
+1 NOTE Proposed child — Georg Michael Lutz. See linked source notes.
+0 @S22@ SOUR
+1 TITL Alsup Connection • Missouri marriage index, books 29 p. 48 and 73 p. 460
+1 NOTE https://sites.google.com/view/alsup-connection/marriage-data/marriage-m-r/missouri-alsup-marriages
+0 @S23@ SOUR
+1 TITL Alsup Connection • Indiana marriage index, Jackson County
+1 NOTE https://sites.google.com/view/alsup-connection/marriage-data/marriage-h-l/indiana-alsup-marriages
+0 @S24@ SOUR
+1 TITL Alsup Connection • Kentucky marriage index, Knox County
+1 NOTE https://sites.google.com/view/alsup-connection/marriage-data/marriage-h-l/kentucky-alsup-marriages
+0 @S25@ SOUR
+1 TITL FamilySearch • John Allsup Jr., collaborative profile LVSN-K2X
+1 NOTE https://ancestors.familysearch.org/en/LVSN-K2X/john-allsup-jr.-1778-1824
+0 @S26@ SOUR
+1 TITL The Douglas Register • Alsup / Potter marriage and baptisms, Virginia
+1 NOTE https://www.seekingmyroots.com/members/files/H011552.pdf
+0 @S27@ SOUR
+1 TITL GreenerPasture • Johann Jacob Trites and Elizabeth Trites
+1 NOTE https://greenerpasture.com/Ancestors/Details/291882
+0 @S28@ SOUR
+1 TITL GreenerPasture • Rosanna Ricker, approximate dates
+1 NOTE https://greenerpasture.com/Ancestors/Details/291883
+0 @S29@ SOUR
+1 TITL Bannisters and Kin • Geldart generation 4, Lewis and Hannah
+1 NOTE https://bannistersandkin.ca/ancestors/Geldart/pafg04.htm
+0 @S30@ SOUR
+1 TITL Gildart family history • New Brunswick, printed pp. 6 and 9–12
+1 NOTE https://www.seekingmyroots.com/members/files/G002746.pdf#page=16
+0 @S31@ SOUR
+1 TITL Find a Grave index via Ancestry • Nelly Pauline Oij, Rockford
+1 NOTE https://www.ancestry.com/search/collections/60525/records/26653866
+0 @S32@ SOUR
+1 TITL Evergreen Cemetery • Armet burials, Colorado Springs
+1 NOTE https://interment.net/data/us/co/elpaso/evergreen/records-am-ar.htm
+0 @S33@ SOUR
+1 TITL MyTrees • Illinois marriage returns, Hellwig and Preis
+1 NOTE https://www.mytrees.com/ancestry-family/il000041-9377/Family_Preview_for_Julius_Hellwig_married_1879_Mary_Preis_in_Illinois.html
+0 @S34@ SOUR
+1 TITL FamilySearch • Ellen Walsh, collaborative profile LTQS-T3L
+1 NOTE https://ancestors.familysearch.org/en/LTQS-T3L/ellen-walsh-1856-1926
+0 @S35@ SOUR
+1 TITL US Patent 2,169,457 • Allen R. Allsup of St. Louis, 1939
+1 NOTE https://patentimages.storage.googleapis.com/f7/2c/85/fe8d3b747e225f/US2169457.pdf
+0 @S36@ SOUR
+1 TITL Alsup Connection • 1850 census extracts and compiler notes
+1 NOTE https://sites.google.com/view/alsup-connection/census-data/1850-census
+0 @S37@ SOUR
+1 TITL Archion • Kreuzwertheim register, 1632–1822, catalog only
+1 NOTE https://www.archion.de/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-aschaffenburg/kreuzwertheim/306874
+0 @IA1@ INDI
+1 NAME John /Allsup/ Jr.
+1 BIRT
+2 DATE ABT 1778
+2 PLAC Virginia
+1 DEAT
+2 DATE 7 SEP 1824
+2 PLAC Jackson County, Indiana
+1 NOTE The Kentucky compilation gives 24 March. The family profile gives 24 July. Both give 1806.
+1 SOUR @S23@
+1 SOUR @S24@
+1 SOUR @S25@
+1 FAMS @F107@
+1 NOTE Proposed parents — John Alsup and Jurya Potter. See family research notes.
+0 @IA2@ INDI
+1 NAME Nancy /Shoemaker/
+1 BIRT
+2 DATE 1791
+1 DEAT
+2 DATE 1854
+1 NOTE The Indiana index lists a second marriage to Isaac Harrell in 1831. Herrill also appears.
+1 SOUR @S23@
+1 SOUR @S24@
+1 SOUR @S25@
+1 SOUR @S36@
+1 FAMS @F107@
+0 @IA3@ INDI
+1 NAME John /Alsup/
+1 NOTE Also Alsop. The register records the couple and three baptisms. It does not establish the link to John Jr.
+1 SOUR @S24@
+1 SOUR @S26@
+1 FAMS @F108@
+0 @IA4@ INDI
+1 NAME Jurya /Potter/
+1 NOTE Spelling varies across the register. Look for Jurga, Jurya and Juriah.
+1 SOUR @S24@
+1 SOUR @S26@
+1 FAMS @F108@
+0 @IA5@ INDI
+1 NAME Jesse /Allsup/
+1 NOTE Listed as a daughter of Richard and Louisa in the Indiana marriage compilation.
+1 SOUR @S23@
+1 FAMS @F110@
+1 NOTE Possible parents Richard Heighton Allsup and Louisa Abigail Shepherd.
+0 @IA6@ INDI
+1 NAME Wesley B. /Black/
+1 SOUR @S23@
+1 FAMS @F110@
+0 @IB0@ INDI
+1 NAME Eunice /Allsup/
+1 BIRT
+2 DATE 1809
+1 DEAT
+2 DATE 1820
+1 SOUR @S25@
+1 NOTE Proposed parents — John Allsup Jr. and Nancy Shoemaker. See family research notes.
+0 @IB1@ INDI
+1 NAME Daniel /Allsup/
+1 BIRT
+2 DATE 1811
+1 DEAT
+2 DATE 1881
+1 SOUR @S25@
+1 NOTE Proposed parents — John Allsup Jr. and Nancy Shoemaker. See family research notes.
+0 @IB2@ INDI
+1 NAME Leonard Claiborn /Allsup/
+1 BIRT
+2 DATE 1812
+1 DEAT
+2 DATE 1881
+1 SOUR @S25@
+1 NOTE Proposed parents — John Allsup Jr. and Nancy Shoemaker. See family research notes.
+0 @IB3@ INDI
+1 NAME Jesse /Allsup/
+1 BIRT
+2 DATE 1814
+1 DEAT
+2 DATE 1843
+1 SOUR @S25@
+1 NOTE Proposed parents — John Allsup Jr. and Nancy Shoemaker. See family research notes.
+0 @IB4@ INDI
+1 NAME Thomas T. /Allsup/
+1 BIRT
+2 DATE 1816
+1 DEAT
+2 DATE 1839
+1 SOUR @S25@
+1 NOTE Proposed parents — John Allsup Jr. and Nancy Shoemaker. See family research notes.
+0 @IB5@ INDI
+1 NAME James M. /Allsup/
+1 BIRT
+2 DATE 1818
+1 DEAT
+2 DATE 1869
+1 SOUR @S25@
+1 NOTE Proposed parents — John Allsup Jr. and Nancy Shoemaker. See family research notes.
+0 @IB6@ INDI
+1 NAME William /Allsup/
+1 BIRT
+2 DATE 1821
+1 DEAT
+2 DATE 1839
+1 SOUR @S25@
+1 NOTE Proposed parents — John Allsup Jr. and Nancy Shoemaker. See family research notes.
+0 @IB7@ INDI
+1 NAME John Craig /Allsup/
+1 BIRT
+2 DATE 1823
+1 DEAT
+2 DATE 1900
+1 SOUR @S25@
+1 NOTE Proposed parents — John Allsup Jr. and Nancy Shoemaker. See family research notes.
+0 @F107@ FAM
+1 HUSB @IA1@
+1 WIFE @IA2@
+1 MARR
+2 DATE 1806
+2 PLAC Knox County, Kentucky
+1 NOTE Proposed family of Richard. The siblings and dates follow a collaborative profile. The marriage indexes support the names of his parents.
+1 SOUR @S23@
+1 SOUR @S24@
+1 SOUR @S25@
+1 NOTE Proposed child — Eunice Allsup.
+1 NOTE Proposed child — Daniel Allsup.
+1 NOTE Proposed child — Leonard Claiborn Allsup.
+1 NOTE Proposed child — Jesse Allsup.
+1 NOTE Proposed child — Thomas T. Allsup.
+1 NOTE Proposed child — James M. Allsup.
+1 NOTE Proposed child — William Allsup.
+1 NOTE Proposed child — John Craig Allsup.
+1 NOTE Proposed child — Richard Allsup.
+0 @ID0@ INDI
+1 NAME Sarah /Alsup/
+1 BIRT
+2 DATE 1 JUL 1763
+1 NOTE Baptized 28 Aug 1763.
+1 SOUR @S26@
+1 NOTE Proposed parents — John Alsup and Jurya Potter. See family research notes.
+0 @ID1@ INDI
+1 NAME William /Alsop/
+1 BIRT
+2 DATE 12 OCT 1764
+1 NOTE Baptized 18 Nov 1764.
+1 SOUR @S26@
+1 NOTE Proposed parents — John Alsup and Jurya Potter. See family research notes.
+0 @ID2@ INDI
+1 NAME Fanny /Alsop/
+1 BIRT
+2 DATE 28 SEP 1766
+1 NOTE Baptized 2 Nov 1766.
+1 SOUR @S26@
+1 NOTE Proposed parents — John Alsup and Jurya Potter. See family research notes.
+0 @F108@ FAM
+1 HUSB @IA3@
+1 WIFE @IA4@
+1 MARR
+2 DATE 23 MAY 1762
+2 PLAC Goochland, Virginia
+1 NOTE The Douglas Register records this marriage and three children. John Jr. is a proposed fourth link based on compiled sources.
+1 SOUR @S24@
+1 SOUR @S26@
+1 NOTE Proposed child — Sarah Alsup.
+1 NOTE Proposed child — William Alsop.
+1 NOTE Proposed child — Fanny Alsop.
+1 NOTE Proposed child — John Allsup Jr..
+0 @IR1@ INDI
+1 NAME Johann Jacob /Trites/
+1 BIRT
+2 DATE 11 FEB 1755
+2 PLAC Philadelphia, Pennsylvania
+1 DEAT
+2 DATE 6 NOV 1803
+2 PLAC Moncton, New Brunswick
+1 NOTE One compilation. Do not merge with the elder Jacob Treitz who settled near Moncton in 1766.
+1 SOUR @S27@
+1 FAMS @F109@
+0 @IR2@ INDI
+1 NAME Rosanna /Ricker/
+1 BIRT
+2 DATE ABT 1758
+2 PLAC Germany
+1 DEAT
+2 DATE ABT 1830
+2 PLAC Westmorland, New Brunswick
+1 NOTE The surname alone cannot establish a connection to Mary Ricker.
+1 SOUR @S28@
+1 FAMS @F109@
+0 @F109@ FAM
+1 HUSB @IR1@
+1 WIFE @IR2@
+1 MARR
+2 DATE ABT 1775
+2 PLAC New Brunswick
+1 NOTE A single compiled family tree names the couple as parents of the Elizabeth who married Felix Lewis. Verify in original records.
+1 SOUR @S27@
+1 SOUR @S28@
+1 NOTE Proposed child — Elizabeth Trites.
+0 @F110@ FAM
+1 HUSB @IA6@
+1 WIFE @IA5@
+1 SOUR @S23@
+1 MARR
+2 DATE 27 DEC 1887
+2 PLAC Jackson County, Indiana
+0 @IN0@ INDI
+1 NAME Mary /Geldart/
+1 BIRT
+2 DATE 1800
+1 SOUR @S21@
+1 NOTE Proposed parents John Geldart III and Elizabeth Mary Lutz, per compiled genealogy.
+1 FAMS @F111@
+0 @IW0@ INDI
+1 NAME Thomas /Hopper/
+1 SOUR @S21@
+1 FAMS @F111@
+0 @F111@ FAM
+1 HUSB @IW0@
+1 WIFE @IN0@
+1 SOUR @S21@
+0 @IN1@ INDI
+1 NAME John “Nixon” /Geldart/
+1 BIRT
+2 DATE 1807
+1 DEAT
+2 DATE 1891
+1 SOUR @S21@
+1 NOTE Proposed parents John Geldart III and Elizabeth Mary Lutz, per compiled genealogy.
+1 FAMS @F112@
+0 @IW1@ INDI
+1 NAME Catherine /Wilson/
+1 SOUR @S21@
+1 FAMS @F112@
+0 @F112@ FAM
+1 HUSB @IN1@
+1 WIFE @IW1@
+1 SOUR @S21@
+0 @IN2@ INDI
+1 NAME James /Geldart/
+1 BIRT
+2 DATE 1808
+1 SOUR @S21@
+1 NOTE Proposed parents John Geldart III and Elizabeth Mary Lutz, per compiled genealogy.
+1 FAMS @F113@
+0 @IW2@ INDI
+1 NAME Esther /Babcock/
+1 SOUR @S21@
+1 FAMS @F113@
+0 @F113@ FAM
+1 HUSB @IN2@
+1 WIFE @IW2@
+1 SOUR @S21@
+0 @IN3@ INDI
+1 NAME William /Geldart/
+1 BIRT
+2 DATE 1817
+1 DEAT
+2 DATE 1880
+1 SOUR @S21@
+1 NOTE Proposed parents John Geldart III and Elizabeth Mary Lutz, per compiled genealogy.
+0 @IN4@ INDI
+1 NAME Roseann /Geldart/
+1 BIRT
+2 DATE 1818
+1 SOUR @S21@
+1 NOTE Proposed parents John Geldart III and Elizabeth Mary Lutz, per compiled genealogy.
+1 FAMS @F114@
+0 @IW4@ INDI
+1 NAME James /Ricker/
+1 SOUR @S21@
+1 FAMS @F114@
+0 @F114@ FAM
+1 HUSB @IW4@
+1 WIFE @IN4@
+1 SOUR @S21@
+0 @IN5@ INDI
+1 NAME Elizabeth “Betsy” /Geldart/
+1 BIRT
+2 DATE ABT 1823
+1 DEAT
+2 DATE 1874
+1 SOUR @S21@
+1 NOTE Proposed parents John Geldart III and Elizabeth Mary Lutz, per compiled genealogy.
+0 @IN6@ INDI
+1 NAME Nancy /Geldart/
+1 SOUR @S21@
+1 NOTE Proposed parents John Geldart III and Elizabeth Mary Lutz, per compiled genealogy.
+1 FAMS @F115@
+0 @IW6@ INDI
+1 NAME Daniel /Perry/
+1 SOUR @S21@
+1 FAMS @F115@
+0 @F115@ FAM
+1 HUSB @IW6@
+1 WIFE @IN6@
+1 SOUR @S21@
+0 @S38@ SOUR
+1 TITL Bannisters and Kin • John Geldart and Mary Rundar
+1 NOTE https://bannistersandkin.ca/ancestors/Geldart/pafg01.htm
+0 @S39@ SOUR
+1 TITL Bannisters and Kin • Martha Smith and John Geldart
+1 NOTE https://bannistersandkin.ca/ancestors/Geldart/pafg02.htm
+0 @S40@ SOUR
+1 TITL E. C. Wright • Samphire Greens, Ricker and Somers households
+1 NOTE https://pekarske.name/docs/samphire.pdf#page=29
+0 TRLR
