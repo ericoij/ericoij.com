@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:09:43.911Z",
+  "generatedAt": "2026-12-18T20:06:12.983Z",
   "observationTime": "2026-12-16T12:00:00.000Z",
   "pressureLevelHpa": 500,
   "region": {
@@ -19,9 +19,9 @@
     "integrationFormula": "state(t+Δt) = state(t) + tendency·Δt"
   },
   "summary": {
-    "stationCount": 18,
-    "averageWindSpeedMs": 21.955555555555556,
-    "averageWindSpeedMph": 49.11317262222222,
+    "stationCount": 19,
+    "averageWindSpeedMs": 21.910526315789475,
+    "averageWindSpeedMph": 49.01244509473685,
     "strongestStation": "Edwards AFB, CA",
     "strongestWindSpeedMs": 40.1,
     "strongestWindSpeedMph": 89.7011336
@@ -163,6 +163,21 @@
       "vMs": 6.522239936583521
     },
     {
+      "id": "USM00072786",
+      "name": "Spokane, WA",
+      "observedAt": "2026-12-16T12:00:00.000Z",
+      "latitude": 47.6806,
+      "longitude": -117.6266,
+      "geopotentialHeightM": 5590,
+      "temperatureC": -17.7,
+      "relativeHumidityPct": null,
+      "windDirectionDeg": 310,
+      "windSpeedMs": 21.1,
+      "windSpeedMph": 47.199349600000005,
+      "uMs": 16.16353774981044,
+      "vMs": -13.56281856438598
+    },
+    {
       "id": "USM00072768",
       "name": "Glasgow, MT",
       "observedAt": "2026-12-16T12:00:00.000Z",
@@ -298,7 +313,5 @@
       "vMs": 0.400916416639228
     }
   ],
-  "warnings": [
-    "fetch failed"
-  ]
+  "warnings": []
 }
