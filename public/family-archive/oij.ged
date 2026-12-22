@@ -178,8 +178,6 @@
 1 OCCU Vice corporal
 2 DATE 1866
 2 SOUR @S13@
-2 STAT challenged
-2 NOTE Probable parents based on exact birth date and parish. Identity link needs confirmation.
 1 FAMS @F1@
 1 NOTE The binder calls him Daniel Oij and gives Dalsland. Laxarby records show soldier Daniel Öij, born 16 February 1825 in Tveta, Värmland.
 1 NOTE A Daniel born that day in Billsvik, Tveta, appears with Sven Petter Boman and Cajsa Andersdotter. The matching date and parish make them his probable parents.
@@ -206,6 +204,13 @@
 1 SOUR @S8@
 1 SOUR @S14@
 1 NOTE Possible parents — Sven Petter Boman and Cajsa Andersdotter. Probable link to Daniel. The boy’s birthday and parish match the soldier’s. His move into service remains untraced.
+1 NOTE Mo AI:13, p. 226 lists soldier Daniel Öij, born 16 February 1825 in Tveta. The matching date and parish support the identification with the child in Billsvik. The move into service remains untraced.
+1 SOUR @S41@
+1 SOUR @S42@
+1 SOUR @S43@
+1 SOUR @S44@
+1 SOUR @S45@
+1 FAMS @F117@
 0 @I17@ INDI
 1 NAME Britta /Andersdotter/
 1 NAME Bergetta
@@ -1792,6 +1797,12 @@
 1 SOUR @S5@
 1 SOUR @S6@
 1 SOUR @S7@
+1 NOTE Two Billsvik registers name Sven Petter as the son of Carl Boman and Lena Cajsa Möller. He married Cajsa Andersdotter in Tveta on 3 May 1823.
+1 SOUR @S41@
+1 SOUR @S42@
+1 SOUR @S43@
+1 SOUR @S44@
+1 FAMC @F116@
 0 @I33@ INDI
 1 NAME Cajsa /Andersdotter/
 1 BIRT
@@ -1802,6 +1813,9 @@
 1 SOUR @S5@
 1 SOUR @S6@
 1 SOUR @S7@
+1 NOTE Cajsa, also written Kajsa, married Sven Petter Boman on 3 May 1823. The household books appear to disagree on November or December 1801, so only her birth year is shown.
+1 SOUR @S43@
+1 SOUR @S44@
 0 @F1@ FAM
 1 HUSB @I16@
 1 WIFE @I17@
@@ -1812,7 +1826,8 @@
 1 NOTE Household member — Johanna Serafia, 29 Apr 1867 · Laxarby, Sweden.
 1 NOTE Household member — Axel, 3 Dec 1872 · Laxarby, Sweden.
 1 SOUR @S14@
-1 NOTE The register lists six children. Carl’s birth entry confirms both parents. The five others appear here as household members pending individual birth checks.
+1 NOTE Carl Fredrik’s birth entry names Daniel and Britta. Sara and Sven Petter also appear in Daniel’s earlier household with Maja Nilsdotter in Mo.
+1 SOUR @S45@
 0 @F2@ FAM
 1 HUSB @I18@
 1 WIFE @I19@
@@ -2105,6 +2120,12 @@
 1 NOTE Household member — Anders, 1832 · Tveta, Sweden.
 1 NOTE Household member — Maria, 1835 · Tveta, Sweden.
 1 NOTE Probable link to Daniel. The boy’s birthday and parish match the soldier’s. His move into service remains untraced.
+1 MARR
+2 DATE 3 MAY 1823
+2 PLAC Tveta, Värmland, Sweden
+2 SOUR @S43@
+1 SOUR @S44@
+1 SOUR @S45@
 0 @S2@ SOUR
 1 TITL Riksarkivet, Laxarby C:6, image 60, entry 2 (1870)
 1 NOTE https://sok.riksarkivet.se/bildvisning/A0019785_00060
@@ -2161,21 +2182,26 @@
 1 BIRT
 2 DATE 8 JAN 1852
 2 PLAC Mo, Sweden
-1 NOTE Mother unverified. Britta was only 13 when Sara was born.
 1 SOUR @S4@
 1 SOUR @S3@
 1 SOUR @S14@
 1 NOTE Household of Daniel Öij and Britta Andersdotter.
+1 NOTE Sara appears with Daniel Öij and Maja Nilsdotter in Öjersbyn before the later Laxarby household with Britta.
+1 SOUR @S45@
+1 FAMC @F117@
 0 @IL1@ INDI
+1 NAME Sven Petter
 1 NAME Sven Peter
 1 BIRT
 2 DATE 8 MAY 1857
 2 PLAC Mo, Sweden
-1 NOTE Mother unverified. Peter may also read Petter.
 1 SOUR @S4@
 1 SOUR @S3@
 1 SOUR @S14@
 1 NOTE Household of Daniel Öij and Britta Andersdotter.
+1 NOTE The Mo register spells his name Sven Petter. His name and birth date link him to the later Laxarby entry for Sven Peter.
+1 SOUR @S45@
+1 FAMC @F117@
 0 @IL2@ INDI
 1 NAME Augusta Emilia
 1 BIRT
@@ -3667,4 +3693,57 @@
 0 @S40@ SOUR
 1 TITL E. C. Wright • Samphire Greens, Ricker and Somers households
 1 NOTE https://pekarske.name/docs/samphire.pdf#page=29
+0 @I64@ INDI
+1 NAME Carl /Boman/
+1 BIRT
+2 DATE 1735
+1 FAMS @F116@
+1 NOTE Two Billsvik registers give Carl’s birth year as 1735. Both list Sven Petter as his son.
+1 SOUR @S41@
+1 SOUR @S42@
+0 @I65@ INDI
+1 NAME Lena Cajsa /Möller/
+1 BIRT
+2 DATE 1759
+1 FAMS @F116@
+1 NOTE The parish books record Lena Cajsa with Carl Boman and their son Sven Petter. Her granddaughter in Billsvik shared both her given names.
+1 SOUR @S41@
+1 SOUR @S42@
+1 SOUR @S7@
+0 @IMaja@ INDI
+1 NAME Maja /Nilsdotter/
+1 BIRT
+2 DATE 9 FEB 1832
+2 PLAC Svanskog, Sweden
+1 FAMS @F117@
+1 NOTE Born in Svanskog, Sweden, on 9 February 1832. The Öjersbyn household lists her with Daniel Öij, Sara and Sven Petter.
+1 SOUR @S45@
+0 @F116@ FAM
+1 HUSB @I64@
+1 WIFE @I65@
+1 CHIL @I32@
+1 SOUR @S41@
+1 SOUR @S42@
+0 @F117@ FAM
+1 HUSB @I16@
+1 WIFE @IMaja@
+1 CHIL @IL0@
+1 CHIL @IL1@
+1 NOTE The Mo household book lists the couple and both children together. Check individual baptism entries for parentage.
+1 SOUR @S45@
+0 @S41@ SOUR
+1 TITL Riksarkivet, Tveta AI:5, p. 216 · Billsvik, 1787–1795
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039187_00238
+0 @S42@ SOUR
+1 TITL Riksarkivet, Tveta AI:7, p. 178 · Billsvik, 1801–1805
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039189_00193
+0 @S43@ SOUR
+1 TITL Riksarkivet, Tveta CI:4, image 25 · Marriage, 3 May 1823
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039211_00025
+0 @S44@ SOUR
+1 TITL Riksarkivet, Tveta AI:11, p. 149 · Billsvik, 1823–1827
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039193_00162
+0 @S45@ SOUR
+1 TITL Riksarkivet, Mo AI:13, p. 226 · Öjersbyn, 1856–1860
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045324_00242
 0 TRLR
