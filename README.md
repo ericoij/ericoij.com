@@ -1,42 +1,35 @@
 # ericoij.com
 
-The source repository for Eric OIJ's public creative studio, private Daily Reflections app, and local AI-assisted media curation tools.
+This repository contains the source for [ericoij.com](https://ericoij.com), Eric's creative portfolio and family-history site, along with tools and experiments used to support it. The site includes [photography](https://ericoij.com/photography), paintings, infographics, a weather model, and family stories.
 
-- Website: [ericoij.com](https://ericoij.com)
-- Photography: [ericoij.com/photography](https://ericoij.com/photography)
-- Daily Reflections / Vibe Check: [vibe.ericoij.com](https://vibe.ericoij.com)
+## Repository guide
 
-## Projects
+| Path | What's here |
+| --- | --- |
+| `public/` | Static website: HTML, CSS, JavaScript, and public media |
+| `photo-curator/` | Local photo and video curation tools |
+| `server.js`, `test/` | Original Express slider-tracker service and tests |
+| `minecraft-server/` | Minecraft server configuration and maintenance scripts |
+| `trading/` | Trading simulation experiments |
+| `DailyReflections/` | Separate, Git-ignored application when present locally; see below |
 
-| Path | Purpose | Runtime |
-| --- | --- | --- |
-| `public/` | Static portfolio for ericoij.com, including The Best of Five Years | Vercel |
-| `DailyReflections/` | Authenticated check-ins, history, charts, and private image uploads | React, Express, Postgres, Vercel |
-| `photo-curator/` | Local photo selection agent with technical scoring and Ollama vision | Node.js, Sharp, Ollama |
-| `minecraft-server/` | Paper Minecraft server configuration and maintenance scripts | Java, Docker |
-| `trading/` | Deterministic trading simulation experiments | Node.js |
+## Work on the website
 
-The root Express service and tests are retained for the original slider-tracker API. New Daily Reflections work lives in `DailyReflections/`.
-
-## Public portfolio
-
-The public site is plain HTML, CSS, and JavaScript with no build step.
+The website is plain HTML, CSS, and JavaScript; it has no build step. To preview it locally, run this from the repository root:
 
 ```powershell
 npx serve public
 ```
 
-The production project is deployed from `public/`. Large local videos and unrelated media are excluded from the deployment package through `public/.vercelignore`.
+Open the local URL printed by the command. Edit files in `public/` and refresh the browser to see changes. For example, the family landing page is `public/family.html`, and Johan Carlberg's story is `public/johan-carlberg.html`.
 
-Deploy:
-
-```powershell
-vercel deploy --cwd public --prod --yes
-```
+The root `vercel.json` configures Vercel to serve `public/`, with clean URLs. Deployment settings and credentials are managed separately in Vercel. Content placed in `public/` is intended for public access: do not put private family records, reflections, credentials, or unapproved media there.
 
 ## Daily Reflections
 
-Daily Reflections is a separate authenticated application. It requires Node.js 22 and Postgres.
+[Daily Reflections / Vibe Check](https://vibe.ericoij.com) is a separate authenticated application for check-ins, history, charts, and private uploads. The local `DailyReflections/` directory is ignored by this repository, so a fresh clone will not include it; obtain and manage that project separately.
+
+When the project is available locally, it uses Node.js 22 and PostgreSQL:
 
 ```powershell
 cd DailyReflections
@@ -44,31 +37,11 @@ npm install
 npm run dev
 ```
 
-Required production configuration:
+Configure the application for your environment before running it. Its production configuration includes `DATABASE_URL`, `ACCESS_PIN`, and `JWT_SECRET`; additional settings may be needed for features such as uploads. See `DailyReflections/VERCEL_DEPLOYMENT.md`, `SECURITY.md`, and `TESTING.md` within that project for setup, deployment, and testing details. Its family archive design is documented in `FAMILY_ARCHIVE_DESIGN.md`; a design document alone does not mean a feature is deployed.
 
-```text
-DATABASE_URL
-ACCESS_PIN
-JWT_SECRET
-```
+## Photo curator
 
-Never commit real values. See `DailyReflections/VERCEL_DEPLOYMENT.md`, `DailyReflections/SECURITY.md`, and `DailyReflections/TESTING.md` for deployment and assurance details.
-
-Verify the application:
-
-```powershell
-npm run ci
-```
-
-## Local photo curator
-
-The curator runs only on the local computer. It creates private thumbnails, detects duplicates, evaluates images with a local Ollama vision model, and learns from **Awesome / Just OK / Pass** feedback.
-
-Requirements:
-
-- Node.js 22+
-- Ollama at `http://127.0.0.1:11434`
-- A vision model such as `gemma3:4b`
+The photo curator runs locally and helps review photos and videos using technical analysis and Ollama vision models. It requires Node.js 22 or later; vision-assisted review also requires Ollama and a compatible local model.
 
 ```powershell
 cd photo-curator
@@ -76,56 +49,29 @@ npm install
 npm start -- --source "C:\path\to\photos"
 ```
 
-Open `http://127.0.0.1:4317`.
+Open `http://127.0.0.1:4317`. For configuration, selection workflows, and upload commands, see [photo-curator/README.md](photo-curator/README.md). Review media and destinations before publishing or uploading.
 
-Create a ranked, resumable shortlist:
+## Checks
 
-```powershell
-npm run select-best
-```
-
-The curator does not move, delete, publish, or upload originals during scanning. Private Vercel Blob uploads are handled by a separate, explicit command after local classification and review. See `photo-curator/README.md` for the complete workflow.
-
-## Testing
-
-Root services:
+Run checks for the part of the project you change:
 
 ```powershell
+# Root Express service (Node.js 20+)
+npm install
+npm test
+
+# Photo curator (Node.js 22+)
+cd photo-curator
 npm install
 npm test
 ```
 
-Photo curator:
+For Daily Reflections, run `npm run ci` from its own directory. Preview changes to the static website in a browser and check the pages and links affected by the change.
 
-```powershell
-cd photo-curator
-npm test
-```
+## Handling personal data
 
-Daily Reflections:
-
-```powershell
-cd DailyReflections
-npm run ci
-```
-
-## Storage and privacy
-
-- Public portfolio assets live under `public/media/`.
-- Private photo originals are stored separately from the public site.
-- Approved private uploads use authenticated Vercel Blob storage.
-- Curator caches, thumbnails, manifests, environment files, and Vercel credentials are git-ignored.
-- Daily Reflections data requires application authentication and a configured database.
-- Do not commit exports, phone-import staging folders, database files, access tokens, or personal photo libraries.
-
-## Repository conventions
-
-- Preserve originals during media processing.
-- Publish only explicitly approved images.
-- Keep secrets in local or Vercel environment variables.
-- Run the relevant project tests before deployment.
-- Treat `public/` and `DailyReflections/` as separate deployments.
+Keep secrets in environment variables and out of Git. Store private photos, exports, database files, and personal records outside the public site; review content before making it public. The public family pages are separate from any authenticated family archive.
 
 ## License
 
-Licensed under the terms in [LICENSE](LICENSE).
+See [LICENSE](LICENSE).
