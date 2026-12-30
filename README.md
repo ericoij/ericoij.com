@@ -7,9 +7,9 @@ This repository contains the source for [ericoij.com](https://ericoij.com), Eric
 | Path | What's here |
 | --- | --- |
 | `public/` | Static website: HTML, CSS, JavaScript, and public media |
-| `photo-curator/` | Local photo and video curation tools |
+| [`photo-curator/`](photo-curator/README.md) | Local photo and video curation tools and their setup guide |
 | `server.js`, `test/` | Original Express slider-tracker service and tests |
-| `minecraft-server/` | Minecraft server configuration and maintenance scripts |
+| [`minecraft-server/`](minecraft-server/README.md) | Minecraft server deployment guide, configuration, and maintenance scripts |
 | `trading/` | Trading simulation experiments |
 | `DailyReflections/` | Separate, Git-ignored application when present locally; see below |
 
@@ -37,7 +37,7 @@ npm install
 npm run dev
 ```
 
-Configure the application for your environment before running it. Its production configuration includes `DATABASE_URL`, `ACCESS_PIN`, and `JWT_SECRET`; additional settings may be needed for features such as uploads. See `DailyReflections/VERCEL_DEPLOYMENT.md`, `SECURITY.md`, and `TESTING.md` within that project for setup, deployment, and testing details. Its family archive design is documented in `FAMILY_ARCHIVE_DESIGN.md`; a design document alone does not mean a feature is deployed.
+Configure the application for your environment before running it. Its production configuration includes `DATABASE_URL`, `ACCESS_PIN`, and `JWT_SECRET`; additional settings may be needed for features such as uploads. The separate project's `VERCEL_DEPLOYMENT.md`, `SECURITY.md`, and `TESTING.md` contain setup, deployment, and testing details. These files are only available when you have that project locally; they are not included in a fresh clone of this repository. Its family archive design is documented there in `FAMILY_ARCHIVE_DESIGN.md`; a design document alone does not mean a feature is deployed.
 
 ## Photo curator
 
