@@ -1,6 +1,5 @@
 const $ = (selector) => document.querySelector(selector);
 const canvas = $("#wind-map");
-const context = canvas.getContext("2d");
 const context = canvas?.getContext("2d");
 
 $("#year").textContent = new Date().getFullYear();
