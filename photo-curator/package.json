@@ -24,6 +24,11 @@
     "ffmpeg-static": "^5.3.0",
     "ffprobe-static": "^3.1.0",
     "heic-convert": "^2.1.0",
-    "sharp": "^0.35.5"
+    "sharp": "^0.34.5"
+  },
+  "overrides": {
+    "@vercel/cli-config": {
+      "zod": "4.6.6"
+    }
   }
 }
