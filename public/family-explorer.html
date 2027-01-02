@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Family explorer · Oij Family Wiki</title>
+<link rel="stylesheet" href="/family-archive/tree.css">
+<style>
+main, header { width:min(1500px,100%); }
+h1 { font-size:clamp(2.2rem,5vw,4rem); margin:0; }
+h2 { font-size:2rem; }
+button, select, input { font:inherit; color:inherit; }
+button,select { background:var(--cream); border:1px solid #908b79; border-radius:6px; padding:7px 12px; cursor:pointer; }
+button:hover, button[aria-pressed=true], #private { background:var(--pine); color:white; }
+#private { padding:12px; }
+#private button { color:var(--pine); background:white; }
+.row { display:flex; align-items:center; gap:6px; flex-wrap:wrap; margin:10px 0; }
+.layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(280px,26%); gap:18px; }
+.panel { margin:0; padding:16px; min-width:0; overflow-wrap:anywhere; }
+#canvas { background:#e6eade; border:1px solid var(--line); border-radius:8px; height:55vh; overflow:auto; cursor:grab; }
+#map { position:relative; transform-origin:0 0; }
+#stage { overflow:hidden; }
+svg { position:absolute; inset:0; pointer-events:none; }
+.person { position:absolute; width:208px; height:84px; text-align:left; padding:9px 12px; box-shadow:0 2px 4px #24362913; }
+.person b { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; line-height:1.22; }
+.person span { display:block; font-size:.82rem; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+#matches { max-height:190px; overflow:auto; }
+#matches button { display:block; width:100%; text-align:left; margin:4px 0; }
+#detail { max-height:80vh; overflow:auto; }
+#detail button { text-align:left; font-size:.9rem; margin:3px 3px 0 0; }
+#detail p { font-size:.95rem; }
+#detail a { display:block; margin-block:8px; }
+#trail { margin:8px 0; font-size:.9rem; overflow-wrap:anywhere; }
+#mode { margin-right:auto; }
+@media(max-width:850px){.layout{grid-template-columns:1fr}#canvas{height:44vh}#detail{max-height:none}.panel{padding:10px}}
+</style>
+<script defer src="/family-archive/explorer.js"></script>
+</head>
+<body>
+<header><a href="/family-tree.html">← Grandma’s family tree</a><a href="/family.html">Family wiki</a></header>
+<main>
+<small>Oij &nbsp; / &nbsp; Allsup &nbsp; / &nbsp; Hellwig &nbsp; / &nbsp; Anderson</small>
+<h1>Family explorer</h1>
+<div class="row"><strong id="mode" role="status">Opening the archive…</strong>
+<button id="open">Open local GEDCOM</button><input type="file" id="file" accept=".ged,.gedcom,.txt" hidden>
+</div>
+<div id="private" hidden>Private view · Your file stays in this tab. <button id="clear">Clear and return to public tree</button></div>
+<p id="error" role="alert" class="warn"></p>
+<div class="layout">
+<div class="panel">
+<label for="find">Find a person</label>
+<input id="find" type="search" placeholder="Name, alternate name or place" autocomplete="off" spellcheck="false">
+<div id="matches"></div>
+<div class="row" id="views">
+<button data-view="close" aria-pressed="true">Close family</button><button data-view="parents" aria-pressed="false">Ancestors</button><button data-view="children" aria-pressed="false">Descendants</button><button data-view="all" aria-pressed="false">Entire tree</button>
+</div>
+<div id="trail" aria-live="polite"></div>
+<div id="canvas" tabindex="0" aria-label="Family chart. Use arrow keys to scroll and Tab to move between people."><div id="stage"><div id="map"></div></div></div>
+<div class="row"><button id="minus" aria-label="Zoom out">−</button><output id="scale">100%</output><button id="plus" aria-label="Zoom in">+</button><button id="fit">Fit</button><button id="center">Center</button><a href="#detail">Person details ↓</a></div>
+<p class="note">Select a name to follow that branch. Parents appear to the left and children to the right. Dashed lines show disputed links or associations such as a shared household. Select a person to check the evidence.</p>
+</div>
+<aside id="detail" class="panel" tabindex="-1" aria-label="Selected person"></aside>
+</div>
+<p class="note">Public records preserve the binder’s relationships, including disputed ones. The Lungstorp household is a possible match. <a href="/johan-carlberg.html">Read the parish research</a>.</p>
+</main>
+</body></html>
