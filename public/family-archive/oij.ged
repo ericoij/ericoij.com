@@ -511,13 +511,17 @@
 2 PAGE 7
 0 @I58@ INDI
 1 NAME Johann /Karlberg/
+1 NOTE The shoemaker appears as Johan Carlberg in the Karlskoga household book (AI:42, image 252, page 323).
+1 SOUR @SLS3@
 1 BIRT
 2 DATE 22 APR 1830
 2 PLAC Södermanland, Sweden
 1 DEAT
 2 DATE 2 JUN 1873
 2 PLAC Sweden
-1 NOTE Listed as the son of Johann DeLajacobi.
+1 NOTE The binder lists Johann DeLajacobi as father. The Lungsund baptism names Anders Magnusson and Anna Andersdotter for a possible match. Identity unconfirmed.
+1 SOUR @SLS4@
+1 SOUR @SLS5@
 1 FAMC @F16@
 1 FAMS @F18@
 1 SOUR @S1@
@@ -587,6 +591,7 @@
 1 SOUR @S29@
 0 @I116@ INDI
 1 NAME Johann /DeLajacobi/
+1 NOTE The father-son relationship in the binder is disputed. The soldier in the family story remains unidentified.
 1 FAMS @F16@
 1 SOUR @S1@
 2 PAGE 8
@@ -1929,6 +1934,7 @@
 1 CHIL @ICand13@
 1 CHIL @ICand14@
 0 @F16@ FAM
+1 NOTE Disputed parentage. The binder identification has not been confirmed.
 1 HUSB @I116@
 1 CHIL @I58@
 0 @F17@ FAM
@@ -3667,4 +3673,74 @@
 0 @S40@ SOUR
 1 TITL E. C. Wright • Samphire Greens, Ricker and Somers households
 1 NOTE https://pekarske.name/docs/samphire.pdf#page=29
+0 @ILS1@ INDI
+1 NAME Anders /Magnusson/
+1 DEAT
+2 DATE 30 NOV 1830
+2 PLAC Lungsund, Värmland, Sweden
+1 NOTE Lungstorp, Lungsund, Sweden. The Lungsund baptism names Anders as Johan’s father. The parish death register records his death on November 30, 1830, at age 28, six months after Johan’s birth.
+1 NOTE The child may be the shoemaker Johan Carlberg. The matching birth date and parish are promising, but the link is unconfirmed. The handwritten records await independent review.
+1 ASSO @I58@
+2 RELA Possible household link
+1 ASSO @ILS2@
+2 RELA Household
+1 ASSO @ILS3@
+2 RELA Household
+1 ASSO @ILS4@
+2 RELA Household
+1 SOUR @SLS4@
+1 SOUR @SLS5@
+1 SOUR @SLS6@
+0 @ILS2@ INDI
+1 NAME Anna /Andersdotter/
+1 NOTE Lungstorp, Lungsund, Sweden. The baptism names Anna, age 25, as Johan’s mother. The next household book may tell us where she and the boys went after Anders died.
+1 NOTE The child may be the shoemaker Johan Carlberg. The matching birth date and parish are promising, but the link is unconfirmed. The handwritten records await independent review.
+1 ASSO @I58@
+2 RELA Possible household link
+1 ASSO @ILS1@
+2 RELA Household
+1 ASSO @ILS3@
+2 RELA Household
+1 ASSO @ILS4@
+2 RELA Household
+1 SOUR @SLS4@
+1 SOUR @SLS5@
+0 @ILS3@ INDI
+1 NAME Magnus
+1 NOTE Lungstorp, Lungsund, Sweden. The household book lists Magnus as one of two boys older than Johan. We have yet to verify his surname and parentage.
+1 NOTE The child may be the shoemaker Johan Carlberg. The matching birth date and parish are promising, but the link is unconfirmed. The handwritten records await independent review.
+1 ASSO @I58@
+2 RELA Possible household link
+1 ASSO @ILS1@
+2 RELA Household
+1 ASSO @ILS2@
+2 RELA Household
+1 ASSO @ILS4@
+2 RELA Household
+1 SOUR @SLS5@
+0 @ILS4@ INDI
+1 NAME Anders
+1 NOTE Lungstorp, Lungsund, Sweden. The younger Anders is one of two older boys listed with Johan. He is distinct from Anders Magnusson, the father named in the baptism. His surname and parentage remain open.
+1 NOTE The child may be the shoemaker Johan Carlberg. The matching birth date and parish are promising, but the link is unconfirmed. The handwritten records await independent review.
+1 ASSO @I58@
+2 RELA Possible household link
+1 ASSO @ILS1@
+2 RELA Household
+1 ASSO @ILS2@
+2 RELA Household
+1 ASSO @ILS3@
+2 RELA Household
+1 SOUR @SLS5@
+0 @SLS4@ SOUR
+1 TITL Lungsund C:5 · image 10, entry 24 · Johan’s baptism
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038120_00010
+0 @SLS5@ SOUR
+1 TITL Lungsund AI:13 · image 33, page 23 · Lungstorp household
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038099_00033
+0 @SLS6@ SOUR
+1 TITL Lungsund C:5 · image 131, entry 23 · Anders’s death
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038120_00131
+0 @SLS3@ SOUR
+1 TITL Karlskoga AI:42 · image 252, page 323
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0002082_00252
 0 TRLR
